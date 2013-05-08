@@ -1,1 +1,1 @@
-* [Pico Plugins](https://github.com/gilbitron/Pico/wiki/Pico-Plugins)
+* [Pico Plugins](Pico-Plugins)
