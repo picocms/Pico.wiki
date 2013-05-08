@@ -1,0 +1,1 @@
+* [Pico RSS Plugin](https://github.com/gilbitron/Pico-RSS-Plugin)
