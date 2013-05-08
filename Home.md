@@ -1,1 +1,1 @@
-* [Pico Plugins](Pico-Plugins)
+* [Pico Plugins](wiki/Pico-Plugins)
