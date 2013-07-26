@@ -6,5 +6,6 @@ List of currently available plugins for Pico:
 * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
 * [Pico Slider](https://github.com/james2doyle/pico_slider)
 * [Pico Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
+* [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 
 If you have created your own plugin for Pico, please feel free to add it here.
