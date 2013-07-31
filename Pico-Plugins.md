@@ -8,5 +8,6 @@ List of currently available plugins for Pico:
 * [Pico Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
+* [Pico Private](https://github.com/jbleuzen/Pico-Private)
 
 If you have created your own plugin for Pico, please feel free to add it here.
