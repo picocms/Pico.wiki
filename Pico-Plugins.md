@@ -9,5 +9,6 @@ List of currently available plugins for Pico:
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
 * [Pico Private](https://github.com/jbleuzen/Pico-Private)
+* [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 
 If you have created your own plugin for Pico, please feel free to add it here.
