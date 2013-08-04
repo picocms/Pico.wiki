@@ -10,5 +10,6 @@ List of currently available plugins for Pico:
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
 * [Pico Private](https://github.com/jbleuzen/Pico-Private)
 * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
+* [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
 
 If you have created your own plugin for Pico, please feel free to add it here.
