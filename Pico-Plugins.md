@@ -11,5 +11,6 @@ List of currently available plugins for Pico:
 * [Pico Private](https://github.com/jbleuzen/Pico-Private)
 * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
+* [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
 
 If you have created your own plugin for Pico, please feel free to add it here.
