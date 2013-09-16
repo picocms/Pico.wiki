@@ -12,5 +12,6 @@ List of currently available plugins for Pico:
 * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
 * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
+* [Pico Useragent](https://github.com/james2doyle/pico_useragent)
 
 If you have created your own plugin for Pico, please feel free to add it here.
