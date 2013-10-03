@@ -15,5 +15,6 @@ List of currently available plugins for Pico:
 * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
 * [Pico Download](https://github.com/james2doyle/pico_download)
 * [Pico Gallery](https://github.com/gidlov/pico-gallery)
+* [Pico Tags](https://github.com/HeyDanReeves/picotags)
 
 If you have created your own plugin for Pico, please feel free to add it here.
