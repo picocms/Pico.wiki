@@ -17,5 +17,6 @@ List of currently available plugins for Pico:
 * [Pico Gallery](https://github.com/gidlov/pico-gallery)
 * [Pico Tags](https://github.com/HeyDanReeves/picotags)
 * [Pico Contact](https://github.com/gidlov/pico-contact)
+* [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
 
 If you have created your own plugin for Pico, please feel free to add it here.
