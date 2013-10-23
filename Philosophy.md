@@ -1,3 +1,3 @@
 Pico should be lean, simple and fast. There are pull requests for all kinds of things but I see most of these as "customisations", which are fine for the sites you may be building, but they are not global functionality which should be included in Pico core.
 
-Part of the idea behind Pico is that it is a base to build on top of. So customisations are actually exactly what you should do with Pico but I don't want to bloat the core with features that not everyone will use. So if you make a customisation that you think others will benefit from then make it into [a plugin](Pico_Plugins).
+Part of the idea behind Pico is that it is a base to build on top of. So customisations are actually exactly what you should do with Pico but I don't want to bloat the core with features that not everyone will use. So if you make a customisation that you think others will benefit from then make it into [a plugin](Pico-Plugins).
