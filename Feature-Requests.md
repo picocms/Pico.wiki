@@ -2,7 +2,7 @@ Pico should be lean, simple and fast. There are pull requests for all kinds of t
 
 Part of the idea behind Pico is that it is a base to build on top of. So customisations are actually exactly what you should do with Pico but I don't want to bloat the core with features that not everyone will use. So if you make a customisation that you think others will benefit from then consider making it into [a plugin](Pico-Plugins) first.
 
-If you definetly think your feature should be in the core then feel free to add it to the "User Feature Requests" list below.
+If you definetly think your feature should be in the core then feel free to add it to the "User Feature Requests" list below. Note that if you are submitting pull requests they should be small (i.e. one feature per request), stick to existing coding conventions and documentation should be updated if required.
 
 **Approved Feature Requests**
 
