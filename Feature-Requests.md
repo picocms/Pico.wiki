@@ -12,4 +12,10 @@ If you definetly think your feature should be in the core then feel free to add 
 
 **User Feature Requests**
 
-* *Nothing yet...*
+* multiple column/block support see https://github.com/NeoBlack/Pico/tree/feature/multiColumnSupport
+* optimize performance: e.g. do not parse content in get_pages call
+* optimize performance: use singleton classes for objects like a page
+* code refactoring: build model and repository classes for objects like pages
+* code refactoring: code cleanup for Pico::__construct() split of in some init methods
+* code refactoring: use a registry pattern instead of "passing by reference" e.g. for template engine
+* better navigation concept: e.g. multi level navigations, navigation templates
