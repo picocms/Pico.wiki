@@ -11,7 +11,9 @@ List of currently available plugins for Pico:
 * [Pico Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
-* [Pico Private](https://github.com/jbleuzen/Pico-Private)
+* Authentification
+  * [Pico Users](https://github.com/nliautaud/pico-users)
+  * [Pico Private](https://github.com/jbleuzen/Pico-Private)
 * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 * Navigation
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
