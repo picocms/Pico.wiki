@@ -18,6 +18,7 @@ List of currently available plugins for Pico:
 * Navigation
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
+  * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
 * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
 * [Pico Download](https://github.com/james2doyle/pico_download)
