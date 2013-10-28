@@ -8,6 +8,7 @@ List of currently available plugins for Pico:
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
   * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
+  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) (also for random text)
 * [Pico Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
@@ -26,6 +27,6 @@ List of currently available plugins for Pico:
 * [Pico Contact](https://github.com/gidlov/pico-contact)
 * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
 * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
-
+* [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins)
 
 If you have created your own plugin for Pico, please feel free to add it here.
