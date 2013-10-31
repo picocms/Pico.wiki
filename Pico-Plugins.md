@@ -9,7 +9,6 @@ List of currently available plugins for Pico:
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
   * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
   * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) (also for random text)
-* [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
 * Authentification
@@ -20,6 +19,8 @@ List of currently available plugins for Pico:
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
   * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins)
+  * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
+  * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
 * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
 * [Pico Download](https://github.com/james2doyle/pico_download)
@@ -28,5 +29,6 @@ List of currently available plugins for Pico:
 * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
 * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
 * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins)
+* [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins)
 
 If you have created your own plugin for Pico, please feel free to add it here.
