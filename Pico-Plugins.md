@@ -8,7 +8,8 @@ List of currently available plugins for Pico:
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
   * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
-  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) (also for random text)
+  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Add's random text and/or image to your site
+  * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
 * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
 * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
 * Authentification
@@ -18,7 +19,7 @@ List of currently available plugins for Pico:
 * Navigation
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
-  * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins)
+  * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
   * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
   * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
@@ -28,7 +29,9 @@ List of currently available plugins for Pico:
 * [Pico Contact](https://github.com/gidlov/pico-contact)
 * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
 * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
-* [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins)
-* [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins)
+* [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
+* [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
+* [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlites #hashtags in your site
+* [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
 
 If you have created your own plugin for Pico, please feel free to add it here.
