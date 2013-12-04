@@ -33,6 +33,6 @@ List of currently available plugins for Pico:
 * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
 * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlites #hashtags in your site
 * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
-* [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to Pico.
+* [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
 
 If you have created your own plugin for Pico, please feel free to add it here.
