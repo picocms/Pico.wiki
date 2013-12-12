@@ -35,5 +35,6 @@ List of currently available plugins for Pico:
 * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
 * [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
 * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
+* [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
 
 If you have created your own plugin for Pico, please feel free to add it here.
