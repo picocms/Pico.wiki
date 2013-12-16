@@ -1,5 +1,6 @@
 * [Documentation](http://pico.dev7studios.com/docs.html)
 * [Plugins](wiki/Pico-Plugins)
 * [Themes](wiki/Pico-Themes)
+* [Showcase](wiki/Pico-Showcase)
 * [Feature Requests](wiki/Feature-Requests)
 * [Using Pico with Nginx](wiki/Using-Pico-with-Nginx)
