@@ -36,5 +36,6 @@ List of currently available plugins for Pico:
 * [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
 * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
 * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
+* [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
 
 If you have created your own plugin for Pico, please feel free to add it here.
