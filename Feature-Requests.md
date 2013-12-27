@@ -20,3 +20,6 @@ If you definitely think your feature should be in the core then feel free to add
 * code refactoring: use a registry pattern instead of "passing by reference" e.g. for template engine
 * better navigation concept: e.g. multi level navigations, navigation templates
 * allow Markdown configuration. e.g set in config
+* Add a RESTful API
+* Make dedicated API Client with a UI akin to Ghost
+* Command-line tool to control/administrate/deploy 
