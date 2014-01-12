@@ -38,5 +38,6 @@ List of currently available plugins for Pico:
 * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
 * [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
 * [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
+* [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
 
 If you have created your own plugin for Pico, please feel free to add it here.
