@@ -1,5 +1,6 @@
 List of currently available plugins for Pico:
 
+* [Pico front-page](https://github.com/superbilk/Pico-front-page), show content from another page on your front page
 * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
 * [Pico Draft](https://github.com/codeforest/pico_draft)
 * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
