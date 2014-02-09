@@ -41,7 +41,7 @@ List of currently available plugins for Pico:
 * [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
 * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
 * [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
-* [RSS Content](https://github.com/john-cheesman/rss-content) - Import content from an RSS feed into a template
+* [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
 
 
 If you have created your own plugin for Pico, please feel free to add it here.
