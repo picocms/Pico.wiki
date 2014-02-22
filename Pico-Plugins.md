@@ -1,5 +1,6 @@
 List of currently available plugins for Pico:
 
+* [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification), Don't clutter your file system with a html file to get verified by google webmaster tools
 * [Pico js helper](https://github.com/superbilk/Pico-js-helper), Add js files easily to your twig templates
 * [Pico front-page](https://github.com/superbilk/Pico-front-page), show content from another page on your front page
 * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
