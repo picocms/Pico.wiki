@@ -46,5 +46,10 @@ List of currently available plugins for Pico:
 * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
 * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
 
+* [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
+* [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
+* [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
+* [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
+* [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
 
 If you have created your own plugin for Pico, please feel free to add it here.
