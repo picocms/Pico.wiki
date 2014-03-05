@@ -45,7 +45,6 @@ List of currently available plugins for Pico:
 * [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
 * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
 * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
-
 * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
 * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
 * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
