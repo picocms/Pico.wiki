@@ -1,10 +1,6 @@
-This is a sample Nginx configuration (unverified):
+This is a sample Nginx configuration:
 
     location / {
-        index       index.html index.htm index.php;
-        try_files   $uri @pico;
-    }
-    
-    location @pico {
-        rewrite     ^(.*)$ /index.php;
+        index       index.php index.html index.htm;
+        try_files $uri $uri/ /index.php?$args;
     }
