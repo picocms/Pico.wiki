@@ -4,5 +4,6 @@ List of currently available themes for Pico:
 * [Redesigned Default Theme for Pico with a better navigation](https://github.com/ahmet2106/pico-navigation)
 * [Simple flat and responsive blog theme for Pico](https://github.com/narcis-radu/pico-pure)
 * [Flat Blog](https://github.com/fuzzyfox/pico-flatui-blog) a simple FlatUI + Bootstrap inspired blog theme.
+* [uikit](https://github.com/khanduras/pico_uikit) A simple [UI Kit](http://getuikit.com) theme with plugin.
 
 If you have created your own theme for Pico, please feel free to add it here.
