@@ -52,5 +52,6 @@ List of currently available plugins for Pico:
 * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
 * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
 * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
+* [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
 
 If you have created your own plugin for Pico, please feel free to add it here.
