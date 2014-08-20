@@ -31,6 +31,8 @@ List of currently available plugins for Pico:
 * [Pico Tags](https://github.com/HeyDanReeves/picotags)
 * [Pico Contact](https://github.com/gidlov/pico-contact)
 * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
+* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
+* [Pico Piwik](https://github.com/bricebou/pico_piwik) - A plugin to integrate Piwik Analytics to your pages, with some options
 * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
 * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
 * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
@@ -54,5 +56,6 @@ List of currently available plugins for Pico:
 * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
 * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
 * [Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections
+* [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
 
 If you have created your own plugin for Pico, please feel free to add it here.
