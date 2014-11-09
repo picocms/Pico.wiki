@@ -59,5 +59,6 @@ List of currently available plugins for Pico:
 * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
 * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
 * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
+* [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
 
 If you have created your own plugin for Pico, please feel free to add it here.
