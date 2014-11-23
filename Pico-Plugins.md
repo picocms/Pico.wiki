@@ -60,5 +60,6 @@ List of currently available plugins for Pico:
 * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
 * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
 * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
+* [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
 
 If you have created your own plugin for Pico, please feel free to add it here.
