@@ -48,6 +48,7 @@ List of currently available plugins for Pico:
 * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
 * [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
 * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
+* [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
 * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
 * [Pico Redirect](https://github.com/nebman/pico-redirect) - Adds a header to redirect to another page
 * [Pico Breadcrumbs](https://github.com/nebman/pico-breadcrumbs) - Adds breadcrumbs navigation
