@@ -22,6 +22,7 @@ List of currently available plugins for Pico:
 * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 * Navigation
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
+  * [Pico Search](https://github.com/mwgg/Pico-Search)
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
   * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
   * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
