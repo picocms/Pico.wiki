@@ -23,3 +23,4 @@ If you definitely think your feature should be in the core then feel free to add
 * Add a RESTful API
 * Make dedicated API Client with a UI akin to Ghost
 * Command-line tool to control/administrate/deploy 
+* Remove all {{ files }} scanning/parsing from core and put it into a plugin 
