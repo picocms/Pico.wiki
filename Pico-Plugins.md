@@ -6,6 +6,7 @@ List of currently available plugins for Pico:
 * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
 * [Pico Draft](https://github.com/codeforest/pico_draft)
 * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
+* [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
 * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
 * Images
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
@@ -66,5 +67,6 @@ List of currently available plugins for Pico:
 * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
 * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
 * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
+* [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
 
 If you have created your own plugin for Pico, please feel free to add it here.
