@@ -30,6 +30,7 @@ List of currently available plugins for Pico:
   * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
   * [Pico Section Content](https://github.com/drifterz28/pico-section-navigation)
   * [Pico Nav Sort](https://github.com/bjmiller121/pico-nav-sort) - Custom sort menu items (rather than alpha or date)
+  * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
 * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
 * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
 * [Pico Download](https://github.com/james2doyle/pico_download)
