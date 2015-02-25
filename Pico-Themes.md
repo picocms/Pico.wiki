@@ -10,5 +10,6 @@ List of currently available themes for Pico:
 * [uikit](https://github.com/khanduras/pico_uikit) A simple [UI Kit](http://getuikit.com) theme with plugin.
 * [Boney](https://github.com/jgabrielsen/Boney) - A [Skeleton](http://getskeleton.com) theme for Pico
 * [Skull](https://github.com/bananana/skull) - A theme utilizing [Skeleton 2.0](http://getskeleton.com/) boilerplate
+* [Pico Blank Blog Theme](https://github.com/maxkreutzfeldt/pico-blank-blog-theme)
 
 If you have created your own theme for Pico, please feel free to add it here.
