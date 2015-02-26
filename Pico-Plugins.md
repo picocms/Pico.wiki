@@ -7,6 +7,7 @@ List of currently available plugins for Pico:
 * [Pico Draft](https://github.com/codeforest/pico_draft)
 * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
 * [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
+* [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
 * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
 * Images
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
