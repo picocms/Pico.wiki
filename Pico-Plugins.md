@@ -10,6 +10,7 @@ List of currently available plugins for Pico:
 * [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
 * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
 * Images
+  * [Pico Flickr](https://github.com/FilipLundby/Pico-Flickr)
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
   * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
