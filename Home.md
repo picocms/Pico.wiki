@@ -3,4 +3,5 @@
 * [Themes](wiki/Pico-Themes)
 * [Showcase](wiki/Pico-Showcase)
 * [Feature Requests](wiki/Feature-Requests)
+* [Using Pico with Jetty (Java)](wiki/Using-Pico-with-Jetty-(Java))
 * [Using Pico with Nginx](wiki/Using-Pico-with-Nginx)
