@@ -1,4 +1,5 @@
 * [Documentation](http://pico.dev7studios.com/docs.html)
+* [Pico Forum](https://groups.google.com/forum/#!forum/picocms)
 * [Plugins](wiki/Pico-Plugins)
 * [Themes](wiki/Pico-Themes)
 * [Showcase](wiki/Pico-Showcase)
