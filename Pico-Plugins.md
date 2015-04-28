@@ -64,7 +64,7 @@ List of currently available plugins for Pico:
 * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
 * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
 * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
-* [Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections
+* [Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections **BROKEN LINK**
 * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
 * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
 * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
