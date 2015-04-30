@@ -71,5 +71,6 @@ List of currently available plugins for Pico:
 * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
 * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
 * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
+* [Pico GutHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
 
 If you have created your own plugin for Pico, please feel free to add it here.
