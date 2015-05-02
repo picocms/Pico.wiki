@@ -72,6 +72,6 @@ List of currently available plugins for Pico:
 * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
 * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
 * [Pico GutHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
-* [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories.
+* [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
 
 If you have created your own plugin for Pico, please feel free to add it here.
