@@ -1,29 +1,26 @@
 List of currently available plugins for Pico:
 
-* [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification), Don't clutter your file system with a html file to get verified by google webmaster tools
-* [Pico js helper](https://github.com/superbilk/Pico-js-helper), Add js files easily to your twig templates
-* [Pico front-page](https://github.com/superbilk/Pico-front-page), show content from another page on your front page
-* [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
-* [Pico Draft](https://github.com/codeforest/pico_draft)
-* [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
-* [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
-* [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
-* [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
-* Images
-  * [Pico Flickr](https://github.com/FilipLundby/Pico-Flickr)
-  * [Pico Slider](https://github.com/james2doyle/pico_slider)
-  * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
-  * [Pico Gallery](https://github.com/gidlov/pico-gallery)
-  * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
-  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Add's random text and/or image to your site
-  * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
-* [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
-* [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
-* Authentification
-  * [Pico Users](https://github.com/nliautaud/pico-users)
-  * [Pico Private](https://github.com/jbleuzen/Pico-Private)
-* [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
-* Navigation
+* [Core](#core)
+* [Navigation](#nav)
+* [Authentication](#auth)
+* [Analytics](#analytics)
+* [Blog](#blog)
+* [Images](#images)
+* [Social/RSS](#social)
+* [Code Helpers](#helper)
+* [Misc.](#misc)
+
+## <a name="core">Core Extension</a>
+  * [Pico front-page](https://github.com/superbilk/Pico-front-page), show content from another page on your front page
+  * [Pico Draft](https://github.com/codeforest/pico_draft)
+  * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
+  * [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
+  * [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
+  * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
+  * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
+  * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
+  
+## <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Search](https://github.com/mwgg/Pico-Search)
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
@@ -33,45 +30,74 @@ List of currently available plugins for Pico:
   * [Pico Section Content](https://github.com/drifterz28/pico-section-navigation)
   * [Pico Nav Sort](https://github.com/bjmiller121/pico-nav-sort) - Custom sort menu items (rather than alpha or date)
   * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
-* [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin)
-* [Pico Useragent](https://github.com/james2doyle/pico_useragent)
-* [Pico Download](https://github.com/james2doyle/pico_download)
-* [Pico Tags](https://github.com/HeyDanReeves/picotags)
-* [Pico Contact](https://github.com/gidlov/pico-contact)
-* [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
-* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
-* [Pico Piwik](https://github.com/bricebou/pico_piwik) - A plugin to integrate Piwik Analytics to your pages, with some options
-* [Pico AJAX](https://github.com/james2doyle/pico_ajax)
-* [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
-* [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
-* [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlites #hashtags in your site
-* [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
-* [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
-* [Pico Disqus](https://github.com/pschmitt/pico_disqus)
-* [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
-* [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
-* [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
-* [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
-* [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
-* [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
-* [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
-* [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
-* [Pico Redirect](https://github.com/nebman/pico-redirect) - Adds a header to redirect to another page
-* [Pico Breadcrumbs](https://github.com/nebman/pico-breadcrumbs) - Adds breadcrumbs navigation
-* [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
-* [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
-* [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
-* [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
-* [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
-* [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
+  * [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
+  * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
+  * [Pico Redirect](https://github.com/nebman/pico-redirect) - Adds a header to redirect to another page
+  * [Pico Breadcrumbs](https://github.com/nebman/pico-breadcrumbs) - Adds breadcrumbs navigation
+  * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
+  * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
+  
+## <a name="auth">Authentification</a>
+  * [Pico Users](https://github.com/nliautaud/pico-users)
+  * [Pico Private](https://github.com/jbleuzen/Pico-Private)
+  * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
+
+## <a name="analytics">Analytics</a>
+  * [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification), Don't clutter your file system with a html file to get verified by google webmaster tools
+  * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
+  * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
+  * [Pico Piwik](https://github.com/bricebou/pico_piwik) - A plugin to integrate Piwik Analytics to your pages, with some options
+  
+## <a name="blog">Blog</a>
+  * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
+  * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin) -
+  * [Pico Tags](https://github.com/HeyDanReeves/picotags) - 
+  * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlites #hashtags in your site
+  * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
+  * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
+  * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
+
+## <a name="images">Images</a>
+  * [Pico Flickr](https://github.com/FilipLundby/Pico-Flickr)
+  * [Pico Slider](https://github.com/james2doyle/pico_slider)
+  * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
+  * [Pico Gallery](https://github.com/gidlov/pico-gallery)
+  * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
+  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Add's random text and/or image to your site
+  * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
+  * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
+  * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
+  * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
+  
+## <a name="social">Social/RSS</a>
+  * [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
+  * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
+  * [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
+  * [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
+  * [Pico GutHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
+  * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
+  * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
+  * [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
+
+## <a name="helper">Code Helpers</a>
+  * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
+  * [Pico js helper](https://github.com/superbilk/Pico-js-helper), Add js files easily to your twig templates
+  * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
+  * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
+  * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
+  
+## <a name="misc">Misc.</a>
+  * [Pico Download](https://github.com/james2doyle/pico_download) - 
+  * [Pico Contact](https://github.com/gidlov/pico-contact) - 
+  * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
+  * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
+  * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
+  * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
+  * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
+  * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
+  * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
+
+## Broken
 * ~~[Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections~~
-* [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
-* [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
-* [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
-* [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
-* [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
-* [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
-* [Pico GutHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
-* [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
 
 If you have created your own plugin for Pico, please feel free to add it here.
