@@ -11,6 +11,6 @@ List of currently available themes for Pico:
 * [Boney](https://github.com/jgabrielsen/Boney) - A [Skeleton](http://getskeleton.com) theme for Pico
 * [Skull](https://github.com/bananana/skull) - A theme utilizing [Skeleton 2.0](http://getskeleton.com/) boilerplate
 * [Pico Blank Blog Theme](https://github.com/maxkreutzfeldt/pico-blank-blog-theme)
-* [NotePaper Theme](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
+* [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
 
 If you have created your own theme for Pico, please feel free to add it here.
