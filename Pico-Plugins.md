@@ -23,7 +23,7 @@ List of currently available plugins for Pico:
 ## <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Search](https://github.com/mwgg/Pico-Search)
-  * [Pico File Search](https://github.com/hshintaro575/Pico-Search)
+  * [Pico File Search](https://github.com/hshintaro575/Pico-File-Search) - File search
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
   * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
   * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
