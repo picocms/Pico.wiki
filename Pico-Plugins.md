@@ -64,7 +64,7 @@ List of currently available plugins for Pico:
   * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
   * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
-  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Add's random text and/or image to your site
+  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Adds random text and/or image to your site
   * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
   * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
   * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
