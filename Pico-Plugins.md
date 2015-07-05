@@ -75,7 +75,7 @@ List of currently available plugins for Pico:
   * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
   * [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
   * [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
-  * [Pico GutHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
+  * [Pico GitHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
   * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
   * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
   * [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
