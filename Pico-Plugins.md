@@ -11,11 +11,12 @@ List of currently available plugins for Pico:
 * [Misc.](#misc)
 
 ## <a name="core">Core Extension</a>
-  * [Pico front-page](https://github.com/superbilk/Pico-front-page), show content from another page on your front page
+  * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
   * [Pico Draft](https://github.com/codeforest/pico_draft)
   * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
   * [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
   * [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
+  * [Pico Contributors](https://github.com/yomli/pico-plugins/tree/master/plugins/pico_contributors) - Backend for multiple authors
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
   * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
@@ -44,16 +45,15 @@ List of currently available plugins for Pico:
   * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 
 ## <a name="analytics">Analytics</a>
-  * [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification), Don't clutter your file system with a html file to get verified by google webmaster tools
+  * [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification) - Don't clutter your file system with a html file to get verified by google webmaster tools
   * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
   * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
   * [Pico Piwik](https://github.com/bricebou/pico_piwik) - A plugin to integrate Piwik Analytics to your pages, with some options
   
 ## <a name="blog">Blog</a>
   * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
-  * [Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin) -
-  * [Pico Tags](https://github.com/HeyDanReeves/picotags) - 
-  * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlites #hashtags in your site
+  * [Pico Tags](https://github.com/HeyDanReeves/picotags) - Adds page tagging functionality
+  * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
   * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
   * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
   * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
@@ -82,14 +82,14 @@ List of currently available plugins for Pico:
 
 ## <a name="helper">Code Helpers</a>
   * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
-  * [Pico js helper](https://github.com/superbilk/Pico-js-helper), Add js files easily to your twig templates
+  * [Pico js helper](https://github.com/superbilk/Pico-js-helper) - Add js files easily to your twig templates
   * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
   * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
   * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
   
 ## <a name="misc">Misc.</a>
-  * [Pico Download](https://github.com/james2doyle/pico_download) - 
-  * [Pico Contact](https://github.com/gidlov/pico-contact) - 
+  * [Pico Download](https://github.com/james2doyle/pico_download) - Force files to download
+  * [Pico Contact](https://github.com/gidlov/pico-contact) - A simple contact form
   * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
   * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
   * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
@@ -97,8 +97,10 @@ List of currently available plugins for Pico:
   * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
   * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
   * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
+  * [Pico Typogrify](https://github.com/mrockwood/Pico-Typogrify-Plugin) - Prettifies text, prevents widows, and provides CSS hooks to style some special cases
 
 ## Broken
 * ~~[Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections~~
+* ~~[Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin) - Adds `/tag/` url, that allows displaying pages with only given tag - **deprecated**~~
 
 If you have created your own plugin for Pico, please feel free to add it here.
