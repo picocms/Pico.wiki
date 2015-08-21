@@ -20,6 +20,7 @@ List of currently available plugins for Pico:
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
   * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
+  * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output
   
 ## <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
