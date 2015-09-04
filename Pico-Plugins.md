@@ -16,6 +16,7 @@ List of currently available plugins for Pico:
   * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
   * [Peeked](https://github.com/coofercat/peeked) - Git-enabled, online Markdown content editor
   * [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
+  * [Miucode](https://github.com/sookoll/miucode) - Online Markdown (or other language) content editor
   * [Pico Contributors](https://github.com/yomli/pico-plugins/tree/master/plugins/pico_contributors) - Backend for multiple authors
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
   * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
