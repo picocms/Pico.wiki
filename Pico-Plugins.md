@@ -37,6 +37,7 @@ List of currently available plugins for Pico:
   * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
   * [Pico Redirect](https://github.com/nebman/pico-redirect) - Adds a header to redirect to another page
   * [Pico Breadcrumbs](https://github.com/nebman/pico-breadcrumbs) - Adds breadcrumbs navigation
+  * [Pico Hide] (https://github.com/somepx/Pico-Hide) - Allows you to hide pages from the navigation
   * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
   * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
   
