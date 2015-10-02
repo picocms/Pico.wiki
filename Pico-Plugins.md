@@ -10,6 +10,9 @@ List of currently available plugins for Pico:
 * [Code Helpers](#helper)
 * [Misc.](#misc)
 
+## UPDATED FOR PICO v.1.0
+*
+
 ## <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
   * [Pico Draft](https://github.com/codeforest/pico_draft)
