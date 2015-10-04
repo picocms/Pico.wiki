@@ -11,7 +11,7 @@ List of currently available plugins for Pico:
 * [Misc.](#misc)
 
 ## UPDATED FOR PICO v.1.0
-*
+* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
 
 ## <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
