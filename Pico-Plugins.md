@@ -13,6 +13,7 @@ List of currently available plugins for Pico:
 ## UPDATED FOR PICO v.1.0
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
 * [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico
+* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
 
 ## <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
@@ -45,7 +46,7 @@ List of currently available plugins for Pico:
   * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
   * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
   
-## <a name="auth">Authentification</a>
+## <a name="auth">Authentication</a>
   * [Pico Users](https://github.com/nliautaud/pico-users)
   * [Pico Private](https://github.com/jbleuzen/Pico-Private)
   * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
@@ -63,6 +64,7 @@ List of currently available plugins for Pico:
   * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
   * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
   * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
+  * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
 
 ## <a name="images">Images</a>
   * [Pico Flickr](https://github.com/FilipLundby/Pico-Flickr)
