@@ -1,6 +1,6 @@
 #Pico Wiki
 
-* **[Documentation](http://pico.dev7studios.com/docs.html)**
+* **[Documentation](http://picocms.org/docs.html)**
 * [Feature Requests](wiki/Feature-Requests)
 * [Localization](wiki/localization)
 * [Pico Forum](https://groups.google.com/forum/#!forum/picocms)
