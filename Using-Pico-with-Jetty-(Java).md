@@ -1,2 +1,0 @@
-If you are on Java and want to test Pico, you can follow the same intruction suggested here for wordpress:
-[https://webtide.com/jetty-spdy-php-and-wordpress/](https://webtide.com/jetty-spdy-php-and-wordpress/)
