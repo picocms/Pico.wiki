@@ -1,9 +1,9 @@
-* [Documentation](http://pico.dev7studios.com/docs.html)
+#Pico Wiki
+
+* **[Documentation](http://pico.dev7studios.com/docs.html)**
+* [Feature Requests](wiki/Feature-Requests)
+* [Localization](wiki/localization)
 * [Pico Forum](https://groups.google.com/forum/#!forum/picocms)
 * [Plugins](wiki/Pico-Plugins)
-* [Themes](wiki/Pico-Themes)
 * [Showcase](wiki/Pico-Showcase)
-* [Localization](wiki/localization)
-* [Feature Requests](wiki/Feature-Requests)
-* [Using Pico with Jetty (Java)](wiki/Using-Pico-with-Jetty-(Java))
-* [Using Pico with Nginx](wiki/Using-Pico-with-Nginx)
+* [Themes](wiki/Pico-Themes)
