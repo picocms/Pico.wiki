@@ -46,6 +46,7 @@ List of currently available plugins for Pico:
   * [Pico Hide] (https://github.com/somepx/Pico-Hide) - Allows you to hide pages from the navigation
   * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
   * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
+  * [Pico Categories Page](https://github.com/julindra/pico_categories_page) - Provide Categories Page and Meta Category.
   
 ## <a name="auth">Authentication</a>
   * [Pico Users](https://github.com/nliautaud/pico-users)
