@@ -88,6 +88,7 @@ List of currently available plugins for Pico:
   * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
   * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
   * [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
+  * [Pico Post Share](https://github.com/julindra/pico_post_share) - Share your Pico post to any social media.
 
 ## <a name="helper">Code Helpers</a>
   * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
