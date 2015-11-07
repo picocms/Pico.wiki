@@ -13,5 +13,6 @@ List of currently available themes for Pico:
 * [Pico Blank Blog Theme](https://github.com/maxkreutzfeldt/pico-blank-blog-theme)
 * [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
 * [The Letter](https://github.com/yomli/pico-plugins/tree/master/themes/the-letter) - A simple responsive blog theme for one to many authors. Letter pages and leather.
+* [Pico Bootstrap](https://github.com/julindra/pico_bootstrap) - Bootstrap 3 theme for PicoCMS.
 
 If you have created your own theme for Pico, please feel free to add it here.
