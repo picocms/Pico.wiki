@@ -2,7 +2,7 @@
 
 * **[Documentation](http://picocms.org/docs.html)**
 * [Localization](wiki/localization)
-* [Pico Forum](https://groups.google.com/forum/#!forum/picocms)
+* ~~[Pico Forum](https://groups.google.com/forum/#!forum/picocms)~~
 * [Plugins](wiki/Pico-Plugins)
 * [Showcase](wiki/Pico-Showcase)
 * [Themes](wiki/Pico-Themes)
