@@ -1,5 +1,5 @@
 Pico Wiki
-* [Home](http://picocms.org/docs.html)
+* [Home](wiki/Home)
 
 Documentation 
 * [User Docs](http://picocms.org/docs.html)
