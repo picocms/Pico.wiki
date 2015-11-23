@@ -1,5 +1,5 @@
 Pico Wiki
-* [Home](wiki/Home)
+* [Home](https://github.com/picocms/Pico/wiki/Home)
 
 Documentation 
 * [User Docs](http://picocms.org/docs.html)
@@ -7,10 +7,10 @@ Documentation
 * [Class Docs](http://picocms.org/phpDoc/master)
 
 Add-Ons
-* [Plugins](wiki/Pico-Plugins)
-* [Themes](wiki/Pico-Themes)
+* [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
+* [Themes](https://github.com/picocms/Pico/wiki/Pico-Themes)
 
 Other
-* [Showcase](wiki/Pico-Showcase)
-* ~~[Localization](wiki/localization)~~
+* [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
+* ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
 * ~~[Pico Forum](https://groups.google.com/forum/#!forum/picocms)~~
