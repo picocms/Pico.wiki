@@ -1,4 +1,4 @@
-You can use the navigation on the right to navigate the various sections of the wiki-- here's come quick links to get you started:
+You can use the navigation on the right to navigate the various sections of the wiki-- here's some links to get you started:
 
 ## Documentation 
 * [User Documentation](http://picocms.org/docs.html)
