@@ -1,5 +1,3 @@
-# Welcome to the __Pico Wiki__! 
-
 You can use the navigation on the right to navigate the various sections of the wiki-- here's come quick links to get you started:
 
 ## Documentation 
