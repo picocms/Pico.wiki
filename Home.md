@@ -1,3 +1,5 @@
+# Pico Wiki
+
 You can use the navigation on the right to navigate the various sections of the wiki-- here's some links to get you started:
 
 ## Documentation 
