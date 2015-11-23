@@ -1,1 +1,1 @@
-Pico was made by [Gilbert Pellegrom](http://gilbert.pellegrom.me/) and is maintained by [The Pico Community](https://github.com/picocms/Pico/graphs/contributors)
+[Pico](http://picocms.org/) was made by [Gilbert Pellegrom](http://gilbert.pellegrom.me/) and is maintained by [The Pico Community](https://github.com/picocms/Pico/graphs/contributors)
