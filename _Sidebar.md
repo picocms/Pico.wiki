@@ -1,3 +1,6 @@
+Pico Wiki
+* [Home](http://picocms.org/docs.html)
+
 Documentation 
 * [User Docs](http://picocms.org/docs.html)
 * [Developer Docs](http://picocms.org/plugin-dev.html)
