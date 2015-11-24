@@ -2,9 +2,9 @@ Pico Wiki
 * [Home](https://github.com/picocms/Pico/wiki/Home)
 
 Documentation 
-* [User Docs](http://picocms.org/docs.html)
-* [Developer Docs](http://picocms.org/plugin-dev.html)
-* [Class Docs](http://picocms.org/phpDoc/master)
+* <a href="http://picocms.org/docs.html" target="_BLANK">User Docs</a>
+* <a href="http://picocms.org/plugin-dev.html" target="_BLANK">Developer Docs</a>
+* <a href="http://picocms.org/phpDoc/master" target="_BLANK">Class Docs</a>
 
 Customization
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
@@ -17,4 +17,4 @@ Contributing
 Other
 * [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
 * ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
-* ~~[Pico Forum](https://groups.google.com/forum/#!forum/picocms)~~
+* ~~<a href="https://groups.google.com/forum/#!forum/picocms" target="_BLANK">Pico Forum</a>~~
