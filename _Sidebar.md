@@ -10,6 +10,10 @@ Add-Ons
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
 * [Themes](https://github.com/picocms/Pico/wiki/Pico-Themes)
 
+Contributing 
+* [Overview](https://github.com/picocms/Pico/wiki#contribute)
+* [Guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md)
+
 Other
 * [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
 * ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
