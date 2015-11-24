@@ -1,4 +1,13 @@
-List of currently available plugins for Pico:
+## UPDATED FOR PICO v.1.0
+* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
+* [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico
+* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
+* [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico
+* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install!
+
+---
+
+List of currently available plugins for `Pico 0.X`:
 
 * [Core](#core)
 * [Navigation](#nav)
@@ -9,13 +18,6 @@ List of currently available plugins for Pico:
 * [Social/RSS](#social)
 * [Code Helpers](#helper)
 * [Misc.](#misc)
-
-## UPDATED FOR PICO v.1.0
-* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
-* [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico
-* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
-* [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico
-* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install!
 
 ## <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
