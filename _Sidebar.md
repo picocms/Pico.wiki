@@ -12,7 +12,7 @@ Customization
 
 Contributing 
 * [Overview](https://github.com/picocms/Pico/wiki#contribute)
-* [Guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md)
+* <a href="https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md" target="_BLANK"> Guidelines </a>
 
 Other
 * [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
