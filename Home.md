@@ -1,6 +1,6 @@
 ![Pico Wiki](https://cloud.githubusercontent.com/assets/640217/11350397/f9341df4-91f6-11e5-925f-e76c34fa731a.jpg)
 
-You can use the navigation menu on the right-hand side to navigate the various different sections of the wiki.
+You can use the navigation menu on the right-hand side to navigate the various different sections of the Pico wiki.
 ======
 
 ## Documentation 
