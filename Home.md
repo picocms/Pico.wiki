@@ -22,7 +22,9 @@ __If you are a plugin or theme developer/designer who has created content for Pi
 * [Themes Wiki](wiki/Pico-Themes), pre-made Themes to change Pico's appearance. 
 
 ## Contribute
-You want to contribute to Pico? We really appreciate that! You can help make Pico better by [contributing code](https://github.com/picocms/Pico/pulls) or [reporting issues](https://github.com/picocms/Pico/issues), but please take note of our [contribution guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md). In general you can contribute in three different areas:
+You want to contribute to Pico? We really appreciate that! 
+
+You can help make Pico better by [contributing code](https://github.com/picocms/Pico/pulls) or [reporting issues](https://github.com/picocms/Pico/issues), but please take note of our [contribution guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md). In general you can contribute in three different areas:
 
 * Plugins & Themes: You’re a plugin developer or theme designer? We love you guys! You can find tons of information about how to develop plugins and themes at http://picocms.org/plugin-dev.html. If you have created a plugin or theme, please add it to our [Wiki](https://github.com/picocms/Pico/wiki), either on the [plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins) or [themes](https://github.com/picocms/Pico/wiki/Pico-Themes) page. Doing so, we may select and promote your plugin or theme on [our website](http://picocms.org/plugins.html) as officially supported!
 
