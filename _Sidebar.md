@@ -6,7 +6,7 @@ Documentation
 * [Developer Docs](http://picocms.org/plugin-dev.html)
 * [Class Docs](http://picocms.org/phpDoc/master)
 
-Add-Ons
+Customization
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
 * [Themes](https://github.com/picocms/Pico/wiki/Pico-Themes)
 
