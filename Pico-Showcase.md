@@ -1,5 +1,3 @@
-Made an awesome site using Pico? Then add it to the list below:
-
 ## Featured
 ### Business
 * [http://www.rmvo.nl](http://www.rmvo.nl) - successful corporate site, uses Pico.
@@ -17,6 +15,7 @@ Made an awesome site using Pico? Then add it to the list below:
 * [http://www.yannperson.com](http://www.yannperson.com) - portfolio site, uses Pico.
 * [おんぷ村(Onpu Mura)](http://onpu-tamago.net/) - Japanese user Takami Chie personal site, uses Pico.
 * [まちづくりエージェント(SIDE BEACH CITY)](http://sbc.yokohama/) - Organizations working in Yokohama, Kanagawa
+* __Made an awesome site using Pico? Add it to the list!__
 
 ## Broken :'( 
 * ~~[http://neocrey.com](http://neocrey.com) Freelancer portfolio site~~
