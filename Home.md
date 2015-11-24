@@ -1,4 +1,4 @@
-![Pico Wiki](https://cloud.githubusercontent.com/assets/640217/11350397/f9341df4-91f6-11e5-925f-e76c34fa731a.jpg)
+![Pico Wiki](https://cloud.githubusercontent.com/assets/640217/11355145/5293edea-9218-11e5-84eb-0c5d26777c6a.jpg)
 
 You can use the navigation menu on the right-hand side to navigate the various different sections of the Pico wiki.
 ======
