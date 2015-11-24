@@ -2,9 +2,9 @@ Pico Wiki
 * [Home](https://github.com/picocms/Pico/wiki/Home)
 
 Documentation 
-* <a href="http://picocms.org/docs.html" target="_BLANK">User Docs</a>
-* <a href="http://picocms.org/plugin-dev.html" target="_BLANK">Developer Docs</a>
-* <a href="http://picocms.org/phpDoc/master" target="_BLANK">Class Docs</a>
+* <a href="http://picocms.org/docs.html" target="_BLANK">User Docs</a> &#8594;
+* <a href="http://picocms.org/plugin-dev.html" target="_BLANK">Developer Docs</a> &#8594;
+* <a href="http://picocms.org/phpDoc/master" target="_BLANK">Class Docs</a> &#8594;
 
 Customization
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
@@ -12,9 +12,9 @@ Customization
 
 Contributing 
 * [Overview](https://github.com/picocms/Pico/wiki#contribute)
-* <a href="https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md" target="_BLANK"> Guidelines </a>
+* <a href="https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md" target="_BLANK"> Guidelines</a> &#8594;
 
 Other
 * [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
 * ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
-* ~~<a href="https://groups.google.com/forum/#!forum/picocms" target="_BLANK">Pico Forum</a>~~
+* ~~<a href="https://groups.google.com/forum/#!forum/picocms" target="_BLANK">Pico Forum</a>~~ &#8594;
