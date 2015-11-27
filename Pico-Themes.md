@@ -12,25 +12,25 @@
 * [Other](#other)
 
 ### Default
-* [Redesigned Default Theme for Pico with a better navigation](https://github.com/ahmet2106/pico-navigation)
+* [Pico Navigation](https://github.com/ahmet2106/pico-navigation) - Redesigned Default Theme for Pico with a better navigation.
 
 ### Blog
-* [Pico Blank Blog Theme](https://github.com/maxkreutzfeldt/pico-blank-blog-theme)
-* [Simple flat and responsive blog theme for Pico](https://github.com/narcis-radu/pico-pure)
-* [Flat Blog](https://github.com/fuzzyfox/pico-flatui-blog) a simple FlatUI + Bootstrap inspired blog theme.
-* [uikit](https://github.com/khanduras/pico_uikit) A simple [UI Kit](http://getuikit.com) theme with plugin.
+* [Pico Blank](https://github.com/maxkreutzfeldt/pico-blank-blog-theme) - Blank blog theme for Pico.
+* [Pico Pure](https://github.com/narcis-radu/pico-pure) - Simple flat and responsive blog theme for Pico.
+* [Pico UIKit](https://github.com/khanduras/pico_uikit) - Simple [UI Kit](http://getuikit.com) theme with plugin.
+* [Pico FlatUI](https://github.com/fuzzyfox/pico-flatui-blog) - Simple FlatUI + Bootstrap inspired blog theme.
+* [The Letter](https://github.com/yomli/pico-plugins/tree/master/themes/the-letter) - Simple responsive blog theme for one to many authors. Letter pages and leather.
 
 ### Bootstrap/Skeleton 
-* [Bootstrap 3](https://github.com/netforger/pico-bootstrap)
-* [Bootstrap Theme for Pico](https://github.com/firemylazer/bootstrap_pico)
-* [Pico Bootstrap](https://github.com/julindra/pico_bootstrap) - Bootstrap 3 theme for PicoCMS.
-* [Skull](https://github.com/bananana/skull) - A theme utilizing [Skeleton 2.0](http://getskeleton.com/) boilerplate
-* [Boney](https://github.com/jgabrielsen/Boney) - A [Skeleton](http://getskeleton.com) theme for Pico
+* [Pico Bootstrap](https://github.com/netforger/pico-bootstrap) - Bootstrap 3 theme for Pico.
+* [Pico Bootstrap](https://github.com/julindra/pico_bootstrap) - Another Bootstrap 3 theme for Pico.
+* [Bootstrap Pico](https://github.com/firemylazer/bootstrap_pico) - Bootstrap theme for Pico.
+* [Skull](https://github.com/bananana/skull) - A theme utilizing [Skeleton 2.0](http://getskeleton.com/) boilerplate.
+* [Boney](https://github.com/jgabrielsen/Boney) - A [Skeleton](http://getskeleton.com) theme for Pico.
 
 ### Other
-* [Foundation 5](https://github.com/netforger/pico-foundation)
-* [Gumby 2](https://github.com/netforger/pico-gumby)
-* [The Letter](https://github.com/yomli/pico-plugins/tree/master/themes/the-letter) - A simple responsive blog theme for one to many authors. Letter pages and leather.
+* [Foundation 5](https://github.com/netforger/pico-foundation) - 
+* [Gumby 2](https://github.com/netforger/pico-gumby) - 
 
 ---
 
