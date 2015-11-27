@@ -1,13 +1,14 @@
 ## &#9733; Plugins for Pico 1.0 &#9733;
+
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options
 * [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install
 
----
+<br>
 
-### Plugins for Pico 0.X: `[depreciated]`
+## Plugins for Pico 0.X: `[depreciated]`
 
 * [Core](#core)
 * [Navigation](#nav)
@@ -19,9 +20,8 @@
 * [Code Helpers](#helper)
 * [Misc.](#misc)
 
----
 
-#### <a name="core">Core Extension</a>
+### <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
   * [Pico Draft](https://github.com/codeforest/pico_draft)
   * [Pico Editor](https://github.com/gilbitron/Pico-Editor-Plugin)
@@ -33,7 +33,7 @@
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
   * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output
   
-#### <a name="nav">Navigation</a>
+### <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Search](https://github.com/mwgg/Pico-Search)
   * [Pico File Search](https://github.com/hshintaro575/Pico-File-Search) - File search
@@ -53,18 +53,18 @@
   * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
   * [Pico Categories Page](https://github.com/julindra/pico_categories_page) - Provide Categories Page and Meta Category.
   
-#### <a name="auth">Authentication</a>
+### <a name="auth">Authentication</a>
   * [Pico Users](https://github.com/nliautaud/pico-users)
   * [Pico Private](https://github.com/jbleuzen/Pico-Private)
   * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 
-#### <a name="analytics">Analytics</a>
+### <a name="analytics">Analytics</a>
   * [Pico google site verificator](https://github.com/superbilk/Pico-google-site-verification) - Don't clutter your file system with a html file to get verified by google webmaster tools
   * [Pico Google Analytics](https://github.com/Janaros/Pico-Analytics)
   * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Another Google Analytics plugin with basic options
   * [Pico Piwik](https://github.com/bricebou/pico_piwik) - A plugin to integrate Piwik Analytics to your pages, with some options
   
-#### <a name="blog">Blog</a>
+### <a name="blog">Blog</a>
   * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
   * [Pico Tags](https://github.com/HeyDanReeves/picotags) - Adds page tagging functionality
   * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
@@ -73,7 +73,7 @@
   * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
   * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
 
-#### <a name="images">Images</a>
+### <a name="images">Images</a>
   * [Pico Flickr](https://github.com/FilipLundby/Pico-Flickr)
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
   * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
@@ -85,7 +85,7 @@
   * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
   * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
   
-#### <a name="social">Social/RSS</a>
+### <a name="social">Social/RSS</a>
   * [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
   * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
   * [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
@@ -96,14 +96,14 @@
   * [Pico RSS To Markdown](https://github.com/CHEWX/pico-rss-to-md) - Import content from an RSS feed into Markdown files
   * [Pico Post Share](https://github.com/julindra/pico_post_share) - Share your Pico post to any social media.
 
-#### <a name="helper">Code Helpers</a>
+### <a name="helper">Code Helpers</a>
   * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
   * [Pico js helper](https://github.com/superbilk/Pico-js-helper) - Add js files easily to your twig templates
   * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
   * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
   * [Nano Resources](https://github.com/benplum/Nano-Resources) - JS/CSS Resource minification and concatenation
   
-#### <a name="misc">Misc.</a>
+### <a name="misc">Misc.</a>
   * [Pico Download](https://github.com/james2doyle/pico_download) - Force files to download
   * [Pico Contact](https://github.com/gidlov/pico-contact) - A simple contact form
   * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
