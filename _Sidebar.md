@@ -16,6 +16,6 @@ Contributing
 * <a href="https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md" target="_BLANK"> Guidelines</a> &#8594;
 
 Other
-* [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)
+* &#9733; [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) &#9733;
 * ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
 * ~~<a href="https://groups.google.com/forum/#!forum/picocms" target="_BLANK">Pico Forum</a>~~ &#8594;
