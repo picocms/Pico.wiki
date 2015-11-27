@@ -17,7 +17,7 @@ Contributing
 
 Other
 
-&#9733; [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) &#9733;
+* &#9733; [Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) &#9733;
 
 Legacy
 * ~~[Localization](https://github.com/picocms/Pico/wiki/localization)~~
