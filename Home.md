@@ -35,4 +35,4 @@ In general you can contribute to Pico in three different areas:
 Don't ever feel like your input isn't important. Pico hadn't been actively maintained or developed in a year before Pico 0.9, and Pico 1.0.x were released. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
 
 ## &#9733; Showcase &#9733;
-Be sure to checkout our [Pico Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase)! If you have created an awesome Pico site and would like to share it, head on down!
+Be sure to checkout our [Pico Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) -- it's chalked full of stunning sites made with Pico &amp; &hearts;!
