@@ -1,4 +1,4 @@
-## PLUGINS FOR PICO 1.0:
+## &#9733; Plugins for Pico 1.0 &#9733;
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options
 * [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
