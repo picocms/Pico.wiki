@@ -7,6 +7,7 @@
 ### Personal
 * [http://pjrvs.com](http://pjrvs.com) - portfolio site, uses Pico.
 * [http://whitesand.gapt.vn](http://whitesand.gapt.vn) - portfolio site, uses Pico.
+* [http://neocrey.com](http://neocrey.com) - portfolio site, uses Pico.
 
 ---
 
@@ -20,5 +21,4 @@
 ---
 
 ## Broken :'( 
-* ~~[http://neocrey.com](http://neocrey.com) Freelancer portfolio site~~
 * ~~[http://blog.phaziz.com](http://blog.phaziz.com) Minimal Blog-Setup for phaziz.com.~~ wordpress? 
