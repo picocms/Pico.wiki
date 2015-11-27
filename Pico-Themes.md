@@ -4,7 +4,7 @@
 
 <br>
 
-### Themes for Pico 0.X: `[depreciated]`
+## Themes for Pico 0.X: `[depreciated]`
 
 * [Default](#default)
 * [Blog](#blog)
