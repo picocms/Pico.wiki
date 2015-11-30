@@ -1,7 +1,7 @@
 Pico
 * [Wiki Home](https://github.com/picocms/Pico/wiki/Home)
-* [Website](http://picocms.org)
-* [Twitter](https://twitter.com/gitpicocms)
+* [Website](http://picocms.org) &#8594;
+* [Twitter](https://twitter.com/gitpicocms) &#8594;
 
 Documentation 
 * <a href="http://picocms.org/docs.html" target="_BLANK">User Docs</a> &#8594;
