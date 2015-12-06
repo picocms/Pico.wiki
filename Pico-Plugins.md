@@ -5,6 +5,7 @@
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
+* [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 
 <br>
 
@@ -31,7 +32,6 @@
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
   * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
-  * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output
   
 ### <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
