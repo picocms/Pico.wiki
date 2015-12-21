@@ -9,7 +9,7 @@
 
 <br>
 
-## Plugins for Pico 0.X: `[depreciated]`
+## Plugins for Pico 0.X: `[deprecated]`
 
 * [Core](#core)
 * [Navigation](#nav)
