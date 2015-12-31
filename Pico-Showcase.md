@@ -35,6 +35,7 @@
 * [http://www.yannperson.com](http://www.yannperson.com) - portfolio site, uses Pico.
 * [おんぷ村(Onpu Mura)](http://onpu-tamago.net/) - Japanese user Takami Chie personal site, uses Pico.
 * [まちづくりエージェント(SIDE BEACH CITY)](http://sbc.yokohama/) - Organizations working in Yokohama, Kanagawa
+* [http://www.jardwebdesign.co.uk](http://www.jardwebdesign.co.uk) - freelancer / portfolio site, uses Pico.
 * __Made an awesome site using Pico? Add it to the list!__
 
 ---
