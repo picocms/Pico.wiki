@@ -13,6 +13,10 @@
 - bird of the Year 2015 in Estonia, uses Pico.
 [![eoy ee](https://cloud.githubusercontent.com/assets/640217/11447872/86e95816-9513-11e5-8726-020184d3ef1f.png)](http://www.eoy.ee/viu)
 
+#### [http://www.brechtken-schumacher.de](http://www.brechtken-schumacher.de)
+- a family owned, middle class business from Germany. Specialises in custom metal cutting and precision lathing
+[![brechtken-schumacher de](http://www.brechtken-schumacher.de/media/img/brechtken-schumacher.png)](http://www.brechtken-schumacher.de)
+
 ---
 
 ### Personal
