@@ -22,15 +22,15 @@
 * [The Letter](https://github.com/yomli/pico-plugins/tree/master/themes/the-letter) - Simple responsive blog theme for one to many authors. Letter pages and leather.
 
 ### Bootstrap/Skeleton 
-* [Pico Bootstrap](https://github.com/netforger/pico-bootstrap) - Bootstrap 3 theme for Pico.
+* [Pico Bootstrap](https://github.com/barryanders/pico-themes/tree/master/pico-bootstrap) - Bootstrap 3 theme for Pico.
 * [Pico Bootstrap](https://github.com/julindra/pico_bootstrap) - Another Bootstrap 3 theme for Pico.
 * [Bootstrap Pico](https://github.com/firemylazer/bootstrap_pico) - Bootstrap theme for Pico.
 * [Skull](https://github.com/bananana/skull) - A theme utilizing [Skeleton 2.0](http://getskeleton.com/) boilerplate.
 * [Boney](https://github.com/jgabrielsen/Boney) - A [Skeleton](http://getskeleton.com) theme for Pico.
 
 ### Other
-* [Foundation 5](https://github.com/netforger/pico-foundation) - 
-* [Gumby 2](https://github.com/netforger/pico-gumby) - 
+* [Foundation 5](https://github.com/barryanders/pico-themes/tree/master/pico-foundation) - Foundation 5 theme for Pico.
+* [Gumby 2](https://github.com/barryanders/pico-themes/tree/master/pico-gumby) - Gumby 2.6 theme for Pico.
 
 ---
 
