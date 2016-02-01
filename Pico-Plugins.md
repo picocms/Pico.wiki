@@ -6,6 +6,9 @@
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
+* [PicoContactModal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
+* [PicoMenuHiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
+* [PicoPlacing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 
 <br>
 
