@@ -1,6 +1,7 @@
 ## &#9733; Themes for Pico 1.0 &#9733;
 
 * [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
+* [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
 
 <br>
 
