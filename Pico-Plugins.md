@@ -9,6 +9,8 @@
 * [PicoContactModal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
 * [PicoMenuHiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [PicoPlacing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
+* [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
+
 
 <br>
 
