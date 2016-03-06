@@ -10,6 +10,7 @@
 * [PicoMenuHiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [PicoPlacing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
+* [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 
 
 <br>
@@ -119,6 +120,7 @@
   * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
   * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
   * [Pico Typogrify](https://github.com/mrockwood/Pico-Typogrify-Plugin) - Prettifies text, prevents widows, and provides CSS hooks to style some special cases
+  * [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 
 #### Broken
 * ~~[Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections~~
