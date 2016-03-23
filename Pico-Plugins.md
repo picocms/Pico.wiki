@@ -11,6 +11,7 @@
 * [PicoPlacing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
 * [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
+* [Pico Images](https://github.com/wilcoverhoeven/pico-images-plugin) - Work with images within a Pico CMS theme.
 
 
 <br>
