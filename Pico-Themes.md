@@ -4,6 +4,7 @@
 * [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
 * [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [identity](https://github.com/BesrourMS/Identity) - HTML5UP Identity Template
+* [Magazine](https://github.com/BesrourMS/magazine) - Magazine : Blogging Theme for Pico CMS
 
 <br>
 
