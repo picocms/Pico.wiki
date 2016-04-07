@@ -5,6 +5,7 @@
 * [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [identity](https://github.com/BesrourMS/Identity) - HTML5UP Identity Template
 * [Magazine](https://github.com/BesrourMS/magazine) - Magazine : Blogging Theme for Pico CMS
+* [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 
 <br>
 
