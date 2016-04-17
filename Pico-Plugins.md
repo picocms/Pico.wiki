@@ -1,18 +1,17 @@
 ## &#9733; Plugins for Pico 1.0 &#9733;
 
-* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
-* [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico.
-* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
-* [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
-* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
-* [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
-* [PicoContactModal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
-* [PicoMenuHiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
-* [PicoPlacing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
-* [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
+* [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
+* [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico.
+* [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
+* [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
+* [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
 * [Pico Images](https://github.com/wilcoverhoeven/pico-images-plugin) - Work with images within a Pico CMS theme.
-
+* [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
+* [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
+* [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
+* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
+* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 
 <br>
 
