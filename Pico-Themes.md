@@ -1,11 +1,12 @@
 ## &#9733; Themes for Pico 1.0 &#9733;
 
-* [pico-jonbeckett](https://github.com/jonbeckett/pico-jonbeckett) - Minimalist Bootstrap theme with Disqus and Google Analytics integration.
-* [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
 * [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
-* [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [identity](https://github.com/BesrourMS/Identity) - HTML5UP Identity Template
+* [just-pico](https://github.com/blocknotes/just-pico) - A simple PureCSS theme with templates for: pages, blog, blog-item and gallery
 * [Magazine](https://github.com/BesrourMS/magazine) - Magazine : Blogging Theme for Pico CMS
+* [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
+* [pico-jonbeckett](https://github.com/jonbeckett/pico-jonbeckett) - Minimalist Bootstrap theme with Disqus and Google Analytics integration.
+* [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 
 
