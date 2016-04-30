@@ -4,10 +4,10 @@ Pico
 * [Twitter](https://twitter.com/gitpicocms) &#8594;
 
 Documentation 
-* <a href="http://picocms.org/docs.html" target="_BLANK">User Docs</a> &#8594;
-* <a href="http://picocms.org/plugin-dev.html" target="_BLANK">Developer Docs</a> &#8594;
-* <a href="http://picocms.org/phpDoc/master" target="_BLANK">Class Docs</a> &#8594;
-* <a href="http://picocms.org/cookbook.html" target="_BLANK">Cookbook</a> &#8594;
+* <a href="http://picocms.org/docs/" target="_BLANK">User Docs</a> &#8594;
+* <a href="http://picocms.org/development/" target="_BLANK">Developer Docs</a> &#8594;
+* <a href="http://picocms.org/phpDoc/" target="_BLANK">Class Docs</a> &#8594;
+* <a href="http://picocms.org/cookbook/" target="_BLANK">Cookbook</a> &#8594;
 
 Customization
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
