@@ -8,6 +8,7 @@
 * [pico-jonbeckett](https://github.com/jonbeckett/pico-jonbeckett) - Minimalist Bootstrap theme with Disqus and Google Analytics integration.
 * [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
+* [Hold](https://github.com/BesrourMS/hold) - Personal Profile Theme for Pico CMS
 
 
 <br>
