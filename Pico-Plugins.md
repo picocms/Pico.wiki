@@ -4,7 +4,6 @@
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
 * [Pico Debug](https://github.com/blocknotes/pico_debug) - A debugging tool for Pico.
 * [Pico Edit](https://github.com/blocknotes/pico_edit) - A simple admin for Pico with pages/404/options editor
-* [Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico.
 * [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
@@ -127,5 +126,6 @@
 #### Broken
 * ~~[Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections~~
 * ~~[Pico Tags](https://github.com/szymonkaliski/Pico-Tags-Plugin) - Adds `/tag/` url, that allows displaying pages with only given tag - **deprecated**~~
+* ~~[Pico Editor](https://github.com/theshka/Pico-Editor-Plugin) - A markdown editor and file manager for Pico.~~
 
 If you have created your own plugin for Pico, please feel free to add it here.
