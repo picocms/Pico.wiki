@@ -13,6 +13,7 @@
 * [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
+* [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
 
 <br>
 
