@@ -9,7 +9,7 @@
 * [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 * [Hold](https://github.com/BesrourMS/hold) - Personal Profile Theme for Pico CMS
-
+* [Personal](https://github.com/BesrourMS/personal) - Free Pico CMS theme that is good for resume and vcard websites.
 
 <br>
 
