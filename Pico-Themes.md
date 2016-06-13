@@ -10,6 +10,7 @@
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 * [Hold](https://github.com/BesrourMS/hold) - Personal Profile Theme for Pico CMS
 * [Personal](https://github.com/BesrourMS/personal) - Free Pico CMS theme that is good for resume and vcard websites.
+* [Clean Blog](https://github.com/BesrourMS/clean-blog) - A clean, Bootstrap blog theme for Pico CMS
 
 <br>
 
