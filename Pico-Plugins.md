@@ -7,16 +7,16 @@
 * [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
+* [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
 * [Pico Images](https://github.com/wilcoverhoeven/pico-images-plugin) - Work with images within a Pico CMS theme.
 * [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
-* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
-* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
-* [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
-* [Pico QueryParamProvier](https://github.com/mightyplow/pico_QueryParamProvider) -> Makes URL query parameters accessible to the twig templates.
+* [Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
+* [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
+* [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 
 <br>
 
