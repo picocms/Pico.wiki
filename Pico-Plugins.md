@@ -15,6 +15,8 @@
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
 * [Pico QueryParamProvier](https://github.com/mightyplow/pico_QueryParamProvider) -> Makes URL query parameters accessible to the twig templates.
+* [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
+* [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 
 <br>
 
