@@ -1,6 +1,7 @@
 ## &#9733; Plugins for Pico 1.0 &#9733;
 
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
+  * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
 * [Pico Debug](https://github.com/blocknotes/pico_debug) - A debugging tool for Pico.
 * [Pico Edit](https://github.com/blocknotes/pico_edit) - A simple admin for Pico with pages/404/options editor
@@ -119,6 +120,7 @@
   * [Pico Contact](https://github.com/gidlov/pico-contact) - A simple contact form
   * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
   * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
+    * [Pico Multilanguage (Updated)](https://github.com/RichardMN/pico_multilanguage) - Fork of the above plugin with updates for Pico 1.0. 
   * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
   * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
   * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
