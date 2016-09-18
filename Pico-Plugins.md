@@ -27,7 +27,8 @@
 
 ### Deprecated
 
-* [Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.
+* ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
+  * Use Pico's official [HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) plugin instead
 
 <br>
 
