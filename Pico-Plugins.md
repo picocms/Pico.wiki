@@ -1,5 +1,12 @@
 ## &#9733; Plugins for Pico 1.0 &#9733;
 
+### Official
+
+* [Pico File Prefixes](https://github.com/PhrozenByte/pico-file-prefixes) - Drop file prefixes from page URLs.
+* [Pico HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) - Access HTTP GET and HTTP POST parameters in Twig templates.
+
+### Third-party
+
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
@@ -13,15 +20,20 @@
 * [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
-* [Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 
+### Deprecated
+
+* [Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.
+
 <br>
 
 ## Plugins for Pico 0.X: `[deprecated]`
+
+Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'll have to try them yourself. If you encounter any problems, please contact the plugin's developer by e.g. opening a new Issue in the plugin's GitHub repository and ask him to upgrade his plugin to Pico 1.0.
 
 * [Core](#core)
 * [Navigation](#nav)
