@@ -36,6 +36,9 @@
 - Neutrino racing - the racing team. Uses Pico to manage portfolio and blog
 [![neutrino racing com](https://cloud.githubusercontent.com/assets/1624855/18469375/4915d0d0-79a8-11e6-8bb6-680bd8256f2c.png)](http://neutrino-racing.com)
 
+#### [http://qnotes.ru](http://qnotes.ru)
+- Qnotes, a mini-blog about web technologies, uses Pico.
+![Qnotes.ru](http://qnotes.ru/img/qn.PNG)
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
