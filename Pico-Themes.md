@@ -12,7 +12,7 @@
 * [Personal](https://github.com/BesrourMS/personal) - Free Pico CMS theme that is good for resume and vcard websites.
 * [Clean Blog](https://github.com/BesrourMS/clean-blog) - A clean, Bootstrap blog theme for Pico CMS
 * [Launch](https://github.com/BesrourMS/launch) - Coming Soon Theme For Pico CMS
-
+* [Story](https://github.com/BesrourMS/story) - A simple & clean, Bootstrap blog theme for Pico
 <br>
 
 ## Themes for Pico 0.X: `[depreciated]`
