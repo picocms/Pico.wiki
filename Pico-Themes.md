@@ -13,6 +13,7 @@
 * [Clean Blog](https://github.com/BesrourMS/clean-blog) - A clean, Bootstrap blog theme for Pico CMS
 * [Launch](https://github.com/BesrourMS/launch) - Coming Soon Theme For Pico CMS
 * [Story](https://github.com/BesrourMS/story) - A simple & clean, Bootstrap blog theme for Pico
+* [Launcher](https://github.com/BesrourMS/launcher) - A Coming Soon Theme For Pico
 <br>
 
 ## Themes for Pico 0.X: `[depreciated]`
