@@ -24,6 +24,13 @@
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
+  * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
+  * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
+  * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
+  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Adds random text and/or image to your site
+  * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
+  * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
+  * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
 
 ### Deprecated
 
@@ -63,9 +70,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Search](https://github.com/mwgg/Pico-Search)
   * [Pico File Search](https://github.com/hshintaro575/Pico-File-Search) - File search
   * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
-  * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
   * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
-  * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
   * [Pico Section Content](https://github.com/drifterz28/pico-section-navigation)
   * [Pico Nav Sort](https://github.com/bjmiller121/pico-nav-sort) - Custom sort menu items (rather than alpha or date)
   * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
@@ -92,7 +97,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
 ### <a name="blog">Blog</a>
   * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
   * [Pico Tags](https://github.com/HeyDanReeves/picotags) - Adds page tagging functionality
-  * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
   * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
   * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
   * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
@@ -104,8 +108,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
   * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
-  * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Adds random text and/or image to your site
-  * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
   * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
   * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
   * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
@@ -122,7 +124,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Post Share](https://github.com/julindra/pico_post_share) - Share your Pico post to any social media.
 
 ### <a name="helper">Code Helpers</a>
-  * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
   * [Pico js helper](https://github.com/superbilk/Pico-js-helper) - Add js files easily to your twig templates
   * [Pico AJAX](https://github.com/james2doyle/pico_ajax)
   * [Pico Useragent](https://github.com/james2doyle/pico_useragent)
@@ -131,7 +132,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
 ### <a name="misc">Misc.</a>
   * [Pico Download](https://github.com/james2doyle/pico_download) - Force files to download
   * [Pico Contact](https://github.com/gidlov/pico-contact) - A simple contact form
-  * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
   * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
     * [Pico Multilanguage (Updated)](https://github.com/RichardMN/pico_multilanguage) - Fork of the above plugin with updates for Pico 1.0. 
   * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
