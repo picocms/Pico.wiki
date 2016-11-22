@@ -31,7 +31,7 @@
 * [Pico PHP Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `phpinfo()` within you site.
 * [Pico PageImage](https://github.com/mcbSolutions/Pico-Plugins) - Image and thumbnail image for the pages array and the meta.
 * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
-
+* [Pico Apache Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `apache_get_version()`, `apache_get_modules()`, `apache_request_headers()` and `apache_response_headers()`  within you site.
 ### Deprecated
 
 * ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
