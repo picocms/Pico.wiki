@@ -1,5 +1,6 @@
 ## &#9733; Themes for Pico 1.0 &#9733;
 
+* [Bits and Pieces](https://github.com/lostkeys/Bits-and-Pieces-Theme-for-Pico) - Turn Pico into a personal Wiki/KB front-end
 * [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
 * [identity](https://github.com/BesrourMS/Identity) - HTML5UP Identity Template
 * [just-pico](https://github.com/blocknotes/just-pico) - A simple PureCSS theme with templates for: pages, blog, blog-item and gallery
