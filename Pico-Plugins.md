@@ -24,6 +24,7 @@
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
+* [Pico TooManyPages](https://github.com/bigicoin/PicoTooManyPages) - For sites with hundreds to thousands of pages, greatly improve performance by skipping the auto menu.
 * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
 * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
