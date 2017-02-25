@@ -16,6 +16,7 @@
 * [Story](https://github.com/BesrourMS/story) - A simple & clean, Bootstrap blog theme for Pico
 * [Launcher](https://github.com/BesrourMS/launcher) - A Coming Soon Theme For Pico
 * [Dimension](https://github.com/BesrourMS/dimension) - HTML5UP Dimension Template For Pico CMS
+* [Ethereal](https://github.com/BesrourMS/ethereal) - HTML5UP Ethereal Template For Pico CMS
 <br>
 
 ## Themes for Pico 0.X: `[depreciated]`
