@@ -35,6 +35,11 @@
 * [Pico Force UTF-8](https://github.com/mcbSolutions/Pico-Plugins) - If you don't have access to change charset header to UTF-8 via .htaccess or php.ini.
 * [Pico Apache Info](https://github.com/mcbSolutions/Pico-Plugins) - Displays the `apache_get_version()`, `apache_get_modules()`, `apache_request_headers()` and `apache_response_headers()`  within you site.
 ### Deprecated
+* [Pico FB Comments](https://github.com/bigicoin/PicoMiscPlugins) - Like the one below but updated with more flexibility.
+* [Pico Share Buttons](https://github.com/bigicoin/PicoMiscPlugins) - Add share buttons powered by jiathis.com service.
+* [Pico Open Graph](https://github.com/bigicoin/PicoMiscPlugins) - Like the one under "Authentication" below but updated with work with current Pico version.
+* [Pico Old Links Redirect](https://github.com/bigicoin/PicoMiscPlugins) - Allow you to set up a redirect mapping to keep old links working if you migrated from other CMS or static.
+
 
 * ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
   * Use Pico's official [HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) plugin instead
