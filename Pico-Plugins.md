@@ -38,6 +38,7 @@
 * [Pico Share Buttons](https://github.com/bigicoin/PicoMiscPlugins) - Add share buttons powered by jiathis.com service.
 * [Pico Open Graph](https://github.com/bigicoin/PicoMiscPlugins) - Like the one under "Authentication" below but updated with work with current Pico version.
 * [Pico Old Links Redirect](https://github.com/bigicoin/PicoMiscPlugins) - Allow you to set up a redirect mapping to keep old links working if you migrated from other CMS or static.
+* [Pico Tumblr Gallery](https://github.com/lorraul/pico-tumblr-gallery) - Create galleries from tagged Tumblr image posts.
 
 ### Deprecated
 
