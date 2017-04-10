@@ -39,6 +39,7 @@
 * [Pico Open Graph](https://github.com/bigicoin/PicoMiscPlugins) - Like the one under "Authentication" below but updated with work with current Pico version.
 * [Pico Old Links Redirect](https://github.com/bigicoin/PicoMiscPlugins) - Allow you to set up a redirect mapping to keep old links working if you migrated from other CMS or static.
 * [Pico Tumblr Gallery](https://github.com/lorraul/pico-tumblr-gallery) - Create galleries from tagged Tumblr image posts.
+* [Pico UI: Card](https://github.com/bigicoin/PicoUI) - Display a Card UI box, typically used for homepage or menu pages to show featured content on your site.
 
 ### Deprecated
 
