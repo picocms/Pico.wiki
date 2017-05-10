@@ -17,6 +17,7 @@
 * [Launcher](https://github.com/BesrourMS/launcher) - A Coming Soon Theme For Pico
 * [Dimension](https://github.com/BesrourMS/dimension) - HTML5UP Dimension Template For Pico CMS
 * [Ethereal](https://github.com/BesrourMS/ethereal) - HTML5UP Ethereal Template For Pico CMS
+* [Skelepico](https://github.com/paulcarl/skelepico-theme) - Free, responsive Skeleton framework theme for Pico CMS with stick nav bar.
 <br>
 
 ## Themes for Pico 0.X: `[depreciated]`
