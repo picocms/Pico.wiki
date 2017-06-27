@@ -21,6 +21,7 @@
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
+* [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
