@@ -12,6 +12,7 @@
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
 * [Pico Debug](https://github.com/blocknotes/pico_debug) - A debugging tool for Pico.
 * [Pico Edit](https://github.com/blocknotes/pico_edit) - A simple admin for Pico with pages/404/options editor
+  * [Pico Edit Mobile](https://github.com/AndiLeni/pico_edit) - A mobile-friendly fork of Pico Edit
 * [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
