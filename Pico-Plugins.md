@@ -28,6 +28,7 @@
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Ampia](https://github.com/bigicoin/PicoAmpia) - Provides support for Google AMP and Facebook Instant Articles for your site.
 * [Pico TooManyPages](https://github.com/bigicoin/PicoTooManyPages) - For sites with hundreds to thousands of pages, greatly improve performance by skipping the auto menu.
+* [Pico CurrentLevel](https://github.com/randomchars42/pico-currentlevel) - Display only pages on the current level in the directory hierarchy and provide a TWIG function for breadcrumbs.
 * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
 * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
