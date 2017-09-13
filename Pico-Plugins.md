@@ -7,6 +7,7 @@
 
 ### Third-party
 
+* [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
@@ -97,7 +98,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Categories Page](https://github.com/julindra/pico_categories_page) - Provide Categories Page and Meta Category.
   
 ### <a name="auth">Authentication</a>
-  * [Pico Users](https://github.com/nliautaud/pico-users)
   * [Pico Private](https://github.com/jbleuzen/Pico-Private)
   * [Pico OpenGraph](https://github.com/ahmet2106/pico-opengraph)
 
