@@ -9,6 +9,7 @@
 
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
 * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
+* [Pico Pages List](https://github.com/nliautaud/pico-pages-list) - Nested pages list.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
@@ -84,7 +85,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
   * [Pico Search](https://github.com/mwgg/Pico-Search)
   * [Pico File Search](https://github.com/hshintaro575/Pico-File-Search) - File search
-  * [Pico Pages List](https://github.com/nliautaud/pico-pages-list)
   * [Pico Xml Sitemap](https://github.com/Techn0tic/Pico_Sitemap)
   * [Pico Section Content](https://github.com/drifterz28/pico-section-navigation)
   * [Pico Nav Sort](https://github.com/bjmiller121/pico-nav-sort) - Custom sort menu items (rather than alpha or date)
