@@ -8,6 +8,7 @@
 ### Third-party
 
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
+* [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
@@ -120,7 +121,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Slider](https://github.com/james2doyle/pico_slider)
   * [Pico Slider (updated)](https://github.com/sookoll/pico_slider) - Slides natural ordering by image name and image path and extension configuration in Pico `config.php` file
   * [Pico Gallery](https://github.com/gidlov/pico-gallery)
-  * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images)
   * [Pico Get Files By Name](https://github.com/james2doyle/pico_get_by_filename)
   * [Pico Advanced Meta](https://github.com/shawnsandy/adv-meta/releases)
   * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
