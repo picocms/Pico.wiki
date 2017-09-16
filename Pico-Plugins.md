@@ -8,8 +8,9 @@
 ### Third-party
 
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
-* [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
+* [Pico Output](https://github.com/nliautaud/pico-output) - Output the page content or data as raw, html, json or xml.
 * [Pico Pages List](https://github.com/nliautaud/pico-pages-list) - Nested pages list.
+* [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
