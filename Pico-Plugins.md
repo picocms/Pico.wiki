@@ -11,6 +11,7 @@
 * [Pico Output](https://github.com/nliautaud/pico-output) - Output the page content or data as raw, html, json or xml.
 * [Pico Pages List](https://github.com/nliautaud/pico-pages-list) - Navigation, nested pages and pages filtering.
 * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
+* [P01contact](https://github.com/nliautaud/p01contact) - Fully featured contact forms, with a simple syntax.
 * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header.
   * [Pico Categorized Pages - Multilingual](https://github.com/RichardMN/Pico-Categorized-Pages) - A fork of the page categorization plugin to make it operate in a multilingual setting (as provided by the Multilanguage plugin).
 * [Pico Contact Modal](https://github.com/ufgum/PicoContactModal) - Contact form in a modal for sites with bootstrap theme.
