@@ -8,6 +8,7 @@
 ### Third-party
 
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
+* [Pico Content Editor](https://github.com/nliautaud/pico-content-editor) - A WYSIWYG content editor.
 * [Pico Output](https://github.com/nliautaud/pico-output) - Output the page content or data as raw, html, json or xml.
 * [Pico Pages List](https://github.com/nliautaud/pico-pages-list) - Navigation, nested pages and pages filtering.
 * [Pico Pages Images](https://github.com/nliautaud/pico-pages-images) - Access images corresponding to the current page.
