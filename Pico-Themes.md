@@ -20,6 +20,7 @@
 * [Ethereal](https://github.com/BesrourMS/ethereal) - HTML5UP Ethereal Template For Pico CMS
 * [Skelepico](https://github.com/paulcarl/skelepico-theme) - Free, responsive Skeleton framework theme for Pico CMS with stick nav bar.
 * [Uncluttered](https://github.com/randomchars42/pico-uncluttered) - Minimal mobile-friendly theme based on Bits and Pieces with initial support for hierarchically structured content via a plugin.
+* [LazyStrap](https://github.com/BesrourMS/LazyStrapPico) - Free Responsive Minimal Bootstrap Theme For Pico CMS
 <br>
 
 ## Themes for Pico 0.X: `[depreciated]`
