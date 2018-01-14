@@ -15,7 +15,6 @@
 
 #### [www.brechtken-schumacher.de](http://www.brechtken-schumacher.de)
 - business website of a family owned, middle class company from Germany, uses Pico.
-[![brechtken-schumacher de](http://www.brechtken-schumacher.de/media/img/brechtken-schumacher.png)](http://www.brechtken-schumacher.de)
 
 ---
 
