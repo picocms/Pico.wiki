@@ -1,19 +1,19 @@
 ## &#9733; Featured &#9733;
 
 ### Business
-#### [http://www.rmvo.nl](http://www.rmvo.nl)
+#### [www.rmvo.nl](http://www.rmvo.nl)
 - successful corporate site, uses Pico.
 [![rmvo nl](https://cloud.githubusercontent.com/assets/640217/11447873/86ed0b32-9513-11e5-9d8e-2d1049ad37a4.png)](http://www.rmvo.nl)
 
-#### [https://botwiki.org](https://botwiki.org/)
+#### [botwiki.org](https://botwiki.org/)
 - resources for creating friendly online bots, uses Pico. 
 [![botwiki org](https://cloud.githubusercontent.com/assets/640217/11447875/86ef0ea0-9513-11e5-8fb8-1e9c75541659.png)](https://botwiki.org/)
 
-#### [http://www.eoy.ee/viu](http://www.eoy.ee/viu)
+#### [www.eoy.ee/viu](http://www.eoy.ee/viu)
 - bird of the Year 2015 in Estonia, uses Pico.
 [![eoy ee](https://cloud.githubusercontent.com/assets/640217/11447872/86e95816-9513-11e5-8726-020184d3ef1f.png)](http://www.eoy.ee/viu)
 
-#### [http://www.brechtken-schumacher.de](http://www.brechtken-schumacher.de)
+#### [www.brechtken-schumacher.de](http://www.brechtken-schumacher.de)
 - business website of a family owned, middle class company from Germany, uses Pico.
 [![brechtken-schumacher de](http://www.brechtken-schumacher.de/media/img/brechtken-schumacher.png)](http://www.brechtken-schumacher.de)
 
@@ -38,7 +38,6 @@
 
 #### [qnotes.ru](http://qnotes.ru)
 - Qnotes, a mini-blog about web technologies, uses Pico.
-![Qnotes.ru](http://qnotes.ru/img/qn.PNG)
 
 #### [claus.design](https://claus.design)
 - Portfolio site, custom theme, uses Pico.
