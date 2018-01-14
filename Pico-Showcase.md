@@ -39,6 +39,9 @@
 #### [http://qnotes.ru](http://qnotes.ru)
 - Qnotes, a mini-blog about web technologies, uses Pico.
 ![Qnotes.ru](http://qnotes.ru/img/qn.PNG)
+
+#### [https://claus.design]
+- Portfolio site, custom theme, uses Pico.
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
