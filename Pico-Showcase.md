@@ -20,36 +20,36 @@
 ---
 
 ### Personal
-#### [http://whitesand.gapt.vn](http://whitesand.gapt.vn)
+#### [whitesand.gapt.vn](http://whitesand.gapt.vn)
 - portfolio site, uses Pico.
 [![whitesand gapt vn](https://cloud.githubusercontent.com/assets/640217/11447874/86ee87e6-9513-11e5-8752-ee01bf6fad8a.png)](http://whitesand.gapt.vn)
 
-#### [http://pjrvs.com](http://pjrvs.com)
+#### [pjrvs.com](http://pjrvs.com)
 - portfolio site, uses Pico.
 [![pjrvs com](https://cloud.githubusercontent.com/assets/640217/11447871/86e8a13c-9513-11e5-9dd1-99fce6881dd4.png)](http://pjrvs.com)
 
-#### [http://neocrey.com](http://neocrey.com)
+#### [neocrey.com](http://neocrey.com)
 - portfolio site, uses Pico.
 [![neocrey com](https://cloud.githubusercontent.com/assets/640217/11447876/8701f254-9513-11e5-82f8-df9aa30208ff.png)](http://neocrey.com)
 
-#### [http://neutrino-racing.com](http://neutrino-racing.com)
+#### [neutrino-racing.com](http://neutrino-racing.com)
 - Neutrino racing - the racing team. Uses Pico to manage portfolio and blog
 [![neutrino racing com](https://cloud.githubusercontent.com/assets/1624855/18469375/4915d0d0-79a8-11e6-8bb6-680bd8256f2c.png)](http://neutrino-racing.com)
 
-#### [http://qnotes.ru](http://qnotes.ru)
+#### [qnotes.ru](http://qnotes.ru)
 - Qnotes, a mini-blog about web technologies, uses Pico.
 ![Qnotes.ru](http://qnotes.ru/img/qn.PNG)
 
-#### [https://claus.design]
+#### [claus.design](https://claus.design)
 - Portfolio site, custom theme, uses Pico.
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
-* [http://www.secondemain.xyz](http://www.secondemain.xyz) - portfolio site, uses Pico.
-* [http://www.yannperson.com](http://www.yannperson.com) - portfolio site, uses Pico.
+* [www.secondemain.xyz](http://www.secondemain.xyz) - portfolio site, uses Pico.
+* [www.yannperson.com](http://www.yannperson.com) - portfolio site, uses Pico.
 * [おんぷ村(Onpu Mura)](http://onpu-tamago.net/) - Japanese user Takami Chie personal site, uses Pico.
 * [まちづくりエージェント(SIDE BEACH CITY)](http://sbc.yokohama/) - Organizations working in Yokohama, Kanagawa
-* [http://www.jardwebdesign.co.uk](http://www.jardwebdesign.co.uk) - freelancer / portfolio site, uses Pico.
+* [www.jardwebdesign.co.uk](http://www.jardwebdesign.co.uk) - freelancer / portfolio site, uses Pico.
 * [fourtonfish.com](https://fourtonfish.com/) - portfolio site and a blog, uses Pico.
 * [Prolégomènes](http://www.prolegomenes.com/) - This pure PICO website runs __more than 2000 pages__ with no problems !
 * __Made an awesome site using Pico? Add it to the list!__
