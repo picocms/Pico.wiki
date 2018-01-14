@@ -19,6 +19,9 @@
 ---
 
 ### Personal
+#### [claus.design](https://claus.design)
+- Portfolio site, custom theme, uses Pico.
+
 #### [whitesand.gapt.vn](http://whitesand.gapt.vn)
 - portfolio site, uses Pico.
 [![whitesand gapt vn](https://cloud.githubusercontent.com/assets/640217/11447874/86ee87e6-9513-11e5-8752-ee01bf6fad8a.png)](http://whitesand.gapt.vn)
@@ -38,8 +41,6 @@
 #### [qnotes.ru](http://qnotes.ru)
 - Qnotes, a mini-blog about web technologies, uses Pico.
 
-#### [claus.design](https://claus.design)
-- Portfolio site, custom theme, uses Pico.
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
