@@ -51,6 +51,7 @@
 * [Pico UI: Card](https://github.com/bigicoin/PicoUI) - Display a Card UI box, typically used for homepage or menu pages to show featured content on your site.
 * [Pico UI: Carousel](https://github.com/bigicoin/PicoUI) - Display a Carousel UI box, typically used for homepage or menu pages to show featured content on your site.
 * [PicoSuggestedLinks](https://github.com/bigicoin/PicoSuggestedLinks) - Display a "Recommended links" module at the bottom of pages, containing a randomized list of links you define.
+* [ForceHttpsPlugin](https://github.com/alejandroliu/ForceHttpsPlugin) - A plugin to force the use of https protocol.
 
 ### Deprecated
 
