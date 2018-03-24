@@ -5,10 +5,6 @@
 - successful corporate site, uses Pico.
 [![rmvo nl](https://cloud.githubusercontent.com/assets/640217/11447873/86ed0b32-9513-11e5-9d8e-2d1049ad37a4.png)](http://www.rmvo.nl)
 
-#### [botwiki.org](https://botwiki.org/)
-- resources for creating friendly online bots, uses Pico. 
-[![botwiki org](https://cloud.githubusercontent.com/assets/640217/11447875/86ef0ea0-9513-11e5-8fb8-1e9c75541659.png)](https://botwiki.org/)
-
 #### [www.eoy.ee/viu](http://www.eoy.ee/viu)
 - bird of the Year 2015 in Estonia, uses Pico.
 [![eoy ee](https://cloud.githubusercontent.com/assets/640217/11447872/86e95816-9513-11e5-8726-020184d3ef1f.png)](http://www.eoy.ee/viu)
