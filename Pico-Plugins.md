@@ -94,11 +94,11 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Section Content](https://github.com/drifterz28/pico-section-navigation)
   * [Pico Nav Sort](https://github.com/bjmiller121/pico-nav-sort) - Custom sort menu items (rather than alpha or date)
   * [Pico Categorized Pages](https://github.com/arckauss/Pico-Categorized-Pages) - Automatically sort and categorize your pages based on your content folder structure and file header
-  * [Pico Placing] (https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
+  * [Pico Placing](https://github.com/ollierik/Pico-Placing) - Allows you to specify the page order explicitly
   * [Pico Menu Sort](https://github.com/midnightLuke/pico-menu-sort) - Sort menu items by weight.
   * [Pico Redirect](https://github.com/nebman/pico-redirect) - Adds a header to redirect to another page
   * [Pico Breadcrumbs](https://github.com/nebman/pico-breadcrumbs) - Adds breadcrumbs navigation
-  * [Pico Hide] (https://github.com/somepx/Pico-Hide) - Allows you to hide pages from the navigation
+  * [Pico Hide](https://github.com/somepx/Pico-Hide) - Allows you to hide pages from the navigation
   * [Nano Navigation](https://github.com/benplum/Nano-Navigation) - Navigation & redirect handling
   * [Nano Header](https://github.com/benplum/Nano-Headers) - Security header handling
   * [Pico Categories Page](https://github.com/julindra/pico_categories_page) - Provide Categories Page and Meta Category.
@@ -116,7 +116,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
 ### <a name="blog">Blog</a>
   * [Pico Blog](https://github.com/mcbSolutions/Pico-Plugins) - Better organize a blog
   * [Pico Tags](https://github.com/HeyDanReeves/picotags) - Adds page tagging functionality
-  * [Pico Custom Post Preview] (https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
+  * [Pico Custom Post Preview](https://github.com/Jecomire/pico-custom-post-preview-plugin) - Provides ability to customise a post's preview text (mainly useful for blogs).
   * [Pico Tag counter](https://github.com/DBC-Works/pico-tag-counter) - Count tag.
   * [Pico Pagination](https://github.com/rewdy/Pico-Pagination)
   * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages
@@ -131,10 +131,10 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Nano Placeholder](https://github.com/benplum/Nano-Placeholder) - Simple placeholder images
   
 ### <a name="social">Social/RSS</a>
-  * [Pico Share] (https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
+  * [Pico Share](https://github.com/narcis-radu/pico-share) - Adds social share links to posts.
   * [Pico Disqus](https://github.com/pschmitt/pico_disqus)
   * [Pico Facebook Comments](https://github.com/netomx/pico-fb) - Enable Facebook comments on your pages
-  * [Pico_share] (https://github.com/besker/pico_share) - Another social share plugin.
+  * [Pico_share](https://github.com/besker/pico_share) - Another social share plugin.
   * [Pico GitHubActivity](https://github.com/theshka/pico_githubactivity) - Display your public GitHub activity feed on your Pico site.
   * [Pico RSS](https://github.com/gilbitron/Pico-RSS-Plugin)
   * [Pico RSS Content](https://github.com/john-cheesman/pico-rss-content) - Import content from an RSS feed into a template
