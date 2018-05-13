@@ -34,7 +34,6 @@
 * [Pico Navigation](https://github.com/ahmet2106/pico-navigation) - Redesigned Default Theme for Pico with a better navigation.
 
 ### Blog
-* [Pico Blank](https://github.com/maxkreutzfeldt/pico-blank-blog-theme) - Blank blog theme for Pico.
 * [Pico Pure](https://github.com/narcis-radu/pico-pure) - Simple flat and responsive blog theme for Pico.
 * [Pico UIKit](https://github.com/khanduras/pico_uikit) - Simple [UI Kit](http://getuikit.com) theme with plugin.
 * [Pico FlatUI](https://github.com/fuzzyfox/pico-flatui-blog) - Simple FlatUI + Bootstrap inspired blog theme.
