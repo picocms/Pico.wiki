@@ -1,4 +1,4 @@
-## &#9733; Plugins for Pico 1.0 &#9733;
+## &#9733; Plugins for Pico 1.0+ &#9733;
 
 ### Official
 
@@ -57,12 +57,16 @@
 
 * ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
   * Use Pico's official [HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) plugin instead
+* ~~[Pico Parse Pages Content](https://github.com/PhrozenByte/pico-parse-pages-content) - Parses the Markdown contents of all your pages.~~
+  * Use Pico's `content` Twig filter instead (e.g. `{{ "sub/page"|content }}`)
+* ~~[Pico Excerpt](https://github.com/PhrozenByte/pico-excerpt) - Creates excperts of all your pages.~~
+  * Use Pico's `Description` meta header instead (use the `%meta.description%` Markdown placeolder and the `{{ meta.description }}` Twig variable)
 
 <br>
 
-## Plugins for Pico 0.X: `[deprecated]`
+## Plugins for Pico 0.X `[deprecated]`
 
-Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'll have to try them yourself. If you encounter any problems, please contact the plugin's developer by e.g. opening a new Issue in the plugin's GitHub repository and ask him to upgrade his plugin to Pico 1.0.
+Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'll have to try them yourself. If you encounter any problems, please contact the plugin's developer by opening a new Issue in the plugin's GitHub repository and ask him to upgrade his plugin to Pico's latest major release.
 
 * [Core](#core)
 * [Navigation](#nav)
@@ -73,7 +77,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
 * [Social/RSS](#social)
 * [Code Helpers](#helper)
 * [Misc.](#misc)
-
 
 ### <a name="core">Core Extension</a>
   * [Pico front-page](https://github.com/superbilk/Pico-front-page) - Show content from another page on your front page
