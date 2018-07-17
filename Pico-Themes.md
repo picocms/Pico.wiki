@@ -38,6 +38,7 @@
 * [Pico UIKit](https://github.com/khanduras/pico_uikit) - Simple [UI Kit](http://getuikit.com) theme with plugin.
 * [Pico FlatUI](https://github.com/fuzzyfox/pico-flatui-blog) - Simple FlatUI + Bootstrap inspired blog theme.
 * [The Letter](https://github.com/yomli/pico-plugins/tree/master/themes/the-letter) - Simple responsive blog theme for one to many authors. Letter pages and leather.
+* [Pico Default Blog](https://github.com/cutterkom/pico-blog-theme) - Blog theme based on the default Pico CMS theme.
 
 ### Bootstrap/Skeleton 
 * [Pico Bootstrap](https://github.com/barryanders/pico-themes/tree/master/pico-bootstrap) - Bootstrap 3 theme for Pico.
