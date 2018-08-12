@@ -7,6 +7,7 @@
 
 ### Third-party
 
+* [PicoAuth](https://github.com/picoauth/picoauth) - Provides various means of authentication and authorization to pages (user accounts, OAuth 2.0 login, access control, page locks).
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
 * [Pico Content Editor](https://github.com/nliautaud/pico-content-editor) - A WYSIWYG content editor.
 * [Pico Output](https://github.com/nliautaud/pico-output) - Output the page content or data as raw, html, json or xml.
