@@ -161,7 +161,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
   * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
   * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
-    * [Pico Nested Pages (Updated)](https://github.com/bluesalt-labs/pico-nestedpages) - Fork of the above plugin with updates for Pico 1.0. 
+    * [Pico Nested Pages (Updated)](https://github.com/BrianGon/pico-nestedpages) - Fork of the above plugin with updates for Pico 2.0. 
   * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
   * [Pico Typogrify](https://github.com/mrockwood/Pico-Typogrify-Plugin) - Prettifies text, prevents widows, and provides CSS hooks to style some special cases
   * [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
