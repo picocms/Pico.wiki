@@ -45,6 +45,5 @@
 * [おんぷ村(Onpu Mura)](http://onpu-tamago.net/) - Japanese user Takami Chie personal site, uses Pico.
 * [まちづくりエージェント(SIDE BEACH CITY)](http://sbc.yokohama/) - Organizations working in Yokohama, Kanagawa
 * [www.jardwebdesign.co.uk](http://www.jardwebdesign.co.uk) - freelancer / portfolio site, uses Pico.
-* [fourtonfish.com](https://fourtonfish.com/) - portfolio site and a blog, uses Pico.
 * [Prolégomènes](http://www.prolegomenes.com/) - This pure PICO website runs __more than 2000 pages__ with no problems !
 * __Made an awesome site using Pico? Add it to the list!__
