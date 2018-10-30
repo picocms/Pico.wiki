@@ -50,6 +50,7 @@
 ### Other
 * [Foundation 5](https://github.com/barryanders/pico-themes/tree/master/pico-foundation) - Foundation 5 theme for Pico.
 * [Gumby 2](https://github.com/barryanders/pico-themes/tree/master/pico-gumby) - Gumby 2.6 theme for Pico.
+* [Gallery](https://github.com/northivanastan/picocms-gallery) - A simple, responsive public domain theme with cool background images
 
 ---
 
