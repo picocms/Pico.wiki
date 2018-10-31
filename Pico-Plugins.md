@@ -1,4 +1,4 @@
-## &#9733; Plugins for Pico 1.0+ &#9733;
+## &#9733; Plugins for Pico 1.0 and Pico 2.0 &#9733;
 
 ### Official
 
