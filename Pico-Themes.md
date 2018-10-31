@@ -1,4 +1,4 @@
-## &#9733; Themes for Pico 1.0 &#9733;
+## &#9733; Themes for Pico 1.0 and Pico 2.0 &#9733;
 
 * [Bits and Pieces](https://github.com/lostkeys/Bits-and-Pieces-Theme-for-Pico) - Turn Pico into a personal Wiki/KB front-end
 * [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
