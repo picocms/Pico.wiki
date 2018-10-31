@@ -23,7 +23,7 @@
 * [LazyStrap](https://github.com/BesrourMS/LazyStrapPico) - Free Responsive Minimal Bootstrap Theme For Pico CMS
 <br>
 
-## Themes for Pico 0.x (deprecated)
+## Themes for Pico 0.x `[deprecated]`
 
 * [Default](#default)
 * [Blog](#blog)
