@@ -39,6 +39,7 @@
 
 #### [hypertextzone.net](https://hypertextzone.net)
 - The Hypertext Zone, another new-ish web tech blog, uses Pico
+[![neutrino racing com](https://hypertextzone.net/assets/screenshot.png)](https://hypertextzone.net)
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
