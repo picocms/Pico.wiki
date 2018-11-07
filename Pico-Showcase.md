@@ -37,6 +37,8 @@
 #### [qnotes.ru](http://qnotes.ru)
 - Qnotes, a mini-blog about web technologies, uses Pico.
 
+#### [hypertextzone.net](https://hypertextzone.net)
+- The Hypertext Zone, another new-ish web tech blog, uses Pico
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
