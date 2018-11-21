@@ -54,6 +54,8 @@
 * [PicoSuggestedLinks](https://github.com/bigicoin/PicoSuggestedLinks) - Display a "Recommended links" module at the bottom of pages, containing a randomized list of links you define.
 * [ForceHttpsPlugin](https://github.com/alejandroliu/ForceHttpsPlugin) - A plugin to force the use of https protocol.
 * [Asset Data](https://github.com/trevorskey/picocms_asset_data_plugin) - Provides information about folder contents to Twig templates.
+* [PicoMailForms](https://github.com/jflepp/PicoMailForms) - Write forms in markdown and send mails. Specify custom success and error messages, send mails to a operator, enable Bootstrap forms
+* [PicoPageFolders](https://github.com/jflepp/PicoPageFolders/blob/master/README.md) - Organizes pages in folders and provides multi language support.
 
 ### Deprecated
 
