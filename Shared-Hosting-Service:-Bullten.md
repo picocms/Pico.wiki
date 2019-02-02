@@ -1,9 +1,0 @@
-Shared hosting, in the web world is equivalent to coexisting in a given place. Take a hypothetical situation for example: A giant property of land belongs to a single owner ‘A’.  A capitalizes on it by selling plots of his land to other owners with their businesses. A has divided his property into 7 plots each varying in a different size. The buyers: ‘B’, ‘C’, ‘D’, ‘E, ‘F’, ‘G’, ‘H’ buy a plot according to the size and structure of the businesses. A sum of payment is made to ‘A’ accordingly. Similarly, ‘A’ can also lease one, or all of his plots if it suits him.
-In [shared hosting](https://www.bullten.com/web-hosting/shared-hosting-france/), a web space is sold or leased to clients, based on the structure and traffic on their websites, to make their websites accessible to general public. Multiple sites can coexist through a single server. These sites are usually available for making information accessible to its users.
-The space is sold by web hosting service providers who manage the space, its technicalities, software updates, etc. It has user friendly features like easy to use control panel which helps its users to upload files, create email accounts etc. In the hypothetical situation above, all the clients have their own space which is affordable for them. Therefore, because it is shared space, it is best suited for websites with less traffic, that require a cost-effective solution for the space. Other websites also share the same resources, computing and networking etc. provided by the same web server.
-Shared hosting space is available to clients for as low as 2$ (for launchers of new websites) to up to 10$ for more demanding websites. Most web hosting service providers provide Linux-based web hosting which offers a wide range of different softwares.
-Shared hosting is a cost-effective solution for:
-•	Launching new websites
-•	Small scale businesses.
-•	Web designers
-•	Clients requiring personal websites
