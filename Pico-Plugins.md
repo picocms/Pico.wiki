@@ -32,6 +32,7 @@
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
 * [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
+* [Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Ampia](https://github.com/bigicoin/PicoAmpia) - Provides support for Google AMP and Facebook Instant Articles for your site.
@@ -93,7 +94,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Admin](https://github.com/coexec/pico_admin) - Administration backend with page tree, markdown RTE, assets (images) manager
   * [Pico Contributors](https://github.com/yomli/pico-plugins/tree/master/plugins/pico_contributors) - Backend for multiple authors
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
-  * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages.
+  * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages (ported to Pico 2.x, see above).
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
   
 ### <a name="nav">Navigation</a>
