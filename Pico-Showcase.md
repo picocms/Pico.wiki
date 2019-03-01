@@ -40,6 +40,10 @@
 #### [hypertextzone.net](https://hypertextzone.net)
 - The Hypertext Zone, another new-ish web tech blog, uses Pico
 [![neutrino racing com](https://hypertextzone.net/assets/screenshot.png)](https://hypertextzone.net)
+
+#### [firmware.magboxes.xyz](https://firmware.magboxes.xyz)
+- Website of MAG Software Portal, custom firmware and wiki for Infomir IPTV STBs, uses Pico.
+[![Image of website](https://firmware.magboxes.xyz/assets/website.png)](https://firmware.magboxes.xyz)
 ---
 
 ## &#9734; More Awesome Sites! &#9734;
