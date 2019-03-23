@@ -24,10 +24,10 @@ The goal in all of this was to all users to click on my images and, well, zoom t
 
 This is the cool part: very little.
 
-Let’s start with your index.twig file. The idea is that we want to substitute our macro labels with the HTML code (or whatever you want, really).
+Let’s start with your **index.twig** file. The idea is that we want to substitute our macro labels with the HTML code (or whatever you want, really).
 
-    {# ==== Do macro Substitution - macros are in our theme YAML ==== #}
-    {% for macro_name, macro_value in config.s_squared_macros %}**`
+    {# ==== Do macro Substitution - macros are in our theme config YAML ==== #}
+    {% for macro_name, macro_value in config.yourwebsite_macros %}**`
         {% set content = content|replace({(macro_name):  (macro_value)}) %}
     {% endfor %}
 
@@ -37,3 +37,20 @@ Let’s start with your index.twig file. The idea is that we want to substitute 
             {{ content }}
          </div>
     </div>
+
+## Part Two: YAML file that contains our website macros
+
+Remember that config directory that contained that config.yml file? You can have more than one configuration file. And since they are YAML files, everything can be structured (which is what I did). So, create a file named `yourwebsite.yml` and put the following in it:
+
+    s_squared_macros:
+        '[img_url]':        '<figure id="myImg" onmousedown="zoomImageClick(this)"><img class="modal-content" alt="" src="'
+        '[img_text]':       '"><figcaption>'
+        '[/img]':           '</figcaption></figure>'
+
+This creates three different macros. They are used as follows:
+
+`[img_url] pico_url [img_text] Hello World [/img]`
+
+## But wait… oh, never mind that was it!
+
+These are macros without any form of parameters (basically simple substitution). It’s simple substitution that makes my creation of pages easier. The best part? It looks far better than the lines upon lines of HTML.
