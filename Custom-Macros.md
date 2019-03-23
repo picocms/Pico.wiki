@@ -26,10 +26,10 @@ This is the cool part: very little.
 
 Let’s start with your index.twig file. The idea is that we want to substitute our macro labels with the HTML code (or whatever you want, really).
 
-`**{# ==== Do macro Substitution - macros are in our theme YAML file and look like [blahblah] ==== #}**`
-`**{% for macro_name, macro_value in config.s_squared_macros %}**`
-`  **{% set content = content|replace({(macro_name):  (macro_value)}) %}**`
-`**{% endfor %}**`
+    {# ==== Do macro Substitution - macros are in our theme YAML ==== #}
+    {% for macro_name, macro_value in config.s_squared_macros %}**`
+        {% set content = content|replace({(macro_name):  (macro_value)}) %}
+    {% endfor %}
 
     {# ==== Display our content like normal ==== #}
     <div id="main">
