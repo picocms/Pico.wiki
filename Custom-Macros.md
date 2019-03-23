@@ -42,7 +42,7 @@ Let’s start with your **index.twig** file. The idea is that we want to substit
 
 Remember that config directory that contained that config.yml file? You can have more than one configuration file. And since they are YAML files, everything can be structured (which is what I did). So, create a file named `yourwebsite.yml` and put the following in it:
 
-    s_squared_macros:
+    yourwebsite_macros:
         '[img_url]':        '<figure id="myImg" onmousedown="zoomImageClick(this)"><img class="modal-content" alt="" src="'
         '[img_text]':       '"><figcaption>'
         '[/img]':           '</figcaption></figure>'
