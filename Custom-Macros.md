@@ -12,11 +12,11 @@ The goal is as our Markdown file is being evaluated by Twig it makes substitutio
 
 Basically, they are stupid simple. Quite literally, we replace all the macros with the target text. For example:
 
-`[img_url] assets/2018/IMG_4026.jpg [img_text] Baby Nine-Banded Armadillo (Dasypus novemcinctus) [/img]`
+    [img_url] assets/2018/IMG_4026.jpg [img_text] Baby Nine-Banded Armadillo (Dasypus novemcinctus) [/img]
 
 Those things with the square brackets are my macros. When they are evaluated they turn into the following:
 
-`<figure id="myImg" onmousedown="zoomImageClick(this)"><img class="modal-content" alt="" src="assets/2018/IMG_4026.jpg"><figcaption>Baby Nine-Banded Armadillo (Dasypus novemcinctus)</figcaption></figure>`
+    <figure id="myImg" onmousedown="zoomImageClick(this)"><img class="modal-content" alt="" src="assets/2018/IMG_4026.jpg"><figcaption>Baby Nine-Banded Armadillo (Dasypus novemcinctus)</figcaption></figure>
 
 The goal in all of this was to all users to click on my images and, well, zoom them up into bigger pictures. As well as spit out a nice looking caption.
 
