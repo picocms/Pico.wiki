@@ -4,7 +4,7 @@ A big win!
 
 ## What are we making?
 
-Technically, what we are creating is a macro language inside Twig. Could we not use Twig macros? From what I understand (noob at Twig!) the answer is no. Twig macros are designed to work in Twig. I want the macros to work inside our Markdown files.
+Technically, what we are creating stupid simple macros with Twig. Could we not use Twig macros? From what I understand (noob at Twig!) the answer is no. Twig macros are designed to work in Twig. I want the macros to work inside our Markdown files.
 
 The goal is to have our Markdown file evaluated by Twig and make substitutions when it encounters our macros.
 
