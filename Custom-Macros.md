@@ -20,7 +20,7 @@ Those things with the square brackets are my macros. When they are evaluated the
 
 The goal in all of this was to allow users to click on my images and zoom them up into bigger pictures. As well as spit out a nice looking caption. This was nigh impossible using markdown. Doing it in HTML was just ugly.
 
-## Okay, you’ve got me interested what do I do?
+## Okay, you’ve got me interested - what do I do?
 
 This is the cool part: very little.
 
