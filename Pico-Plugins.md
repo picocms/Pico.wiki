@@ -59,7 +59,8 @@
 * [PicoMailForms](https://github.com/jflepp/PicoMailForms) - Write forms in markdown and send mails. Specify custom success and error messages, send mails to a operator, enable Bootstrap forms
 * [PicoPageFolders](https://github.com/jflepp/PicoPageFolders) - Organizes pages in folders and provides multi language support.
 * [PicoFileTime](https://github.com/jflepp/PicoFileTime) - Adds the last write time to the page meta.
-
+* [GrabAssets](https://github.com/lloydsargent/grabassets) - Gets you a list of all your assets in a nice big array.
+* [MarkdownMacros](https://github.com/lloydsargent/MarkdownMacros) - Allows the user to create macros that can be embedded in Markdown files.
 
 ### Deprecated
 
