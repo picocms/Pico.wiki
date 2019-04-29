@@ -6,5 +6,10 @@ Statistics
 
 * **Release Asset Downloads:** http://www.somsubhra.com/github-release-stats/?username=picocms&repository=Pico
 
-* **Packagist Install Statistics:** https://packagist.org/packages/picocms/pico/stats  
-  Installations using Packagist are partly covered by the git clone statistics. This depends on whether `composer` downloads source code archives (`composer` prefers and defaults to this option) or clones the repository. In the latter case the download is also counted as part of the git clones statistics (see above).
+* **Packagist Install Statistics:**
+
+  * `picocms/pico`: https://packagist.org/packages/picocms/pico/stats  
+    Installations using Packagist are partly covered by the Git Clone Statistics. This depends on whether Composer downloads source code archives (Composer prefers and defaults to this option) or clones the Git repository. If Composer clones the repository, the installation is shown in both the Packagist Install Statistics and Git Clone Statistics (see above).
+
+  * `picocms/pico-composer`: https://packagist.org/packages/picocms/pico-composer/stats
+    All installations of `picocms/pico-composer` are also counted as installations of `picocms/pico`. If `picocms/pico` shows more installations than `picocms/pico-composer`, it is due to people creating their own `composer.json` or adding Pico to an existing project instead of using `picocms/pico-composer`.
