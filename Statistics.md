@@ -11,5 +11,5 @@ Statistics
   * `picocms/pico`: https://packagist.org/packages/picocms/pico/stats  
     Installations using Packagist are partly covered by the Git Clone Statistics. This depends on whether Composer downloads source code archives (Composer prefers and defaults to this option) or clones the Git repository. If Composer clones the repository, the installation is shown in both the Packagist Install Statistics and Git Clone Statistics (see above).
 
-  * `picocms/pico-composer`: https://packagist.org/packages/picocms/pico-composer/stats
+  * `picocms/pico-composer`: https://packagist.org/packages/picocms/pico-composer/stats  
     All installations of `picocms/pico-composer` are also counted as installations of `picocms/pico`. If `picocms/pico` shows more installations than `picocms/pico-composer`, it is due to people creating their own `composer.json` or adding Pico to an existing project instead of using `picocms/pico-composer`.
