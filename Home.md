@@ -1,38 +1,42 @@
-![Pico Wiki](https://cloud.githubusercontent.com/assets/640217/11355145/5293edea-9218-11e5-84eb-0c5d26777c6a.jpg)
+در نگاه اول افزایش سئو سایت وردپرسی معانی مختلفی دارد و با روش های مختلفی انجام می شود در این پست قصد دارم روش های ساده برای  [سئو سایت](https://www.seouser.ir)  بهتر سایت وردپرسی را معرفی کنم البته که این فقط تعدادی از روش ها هستند و سئو پیچیدگی های بیشتری دارد ولی این نکات جزو نکات اصلی داشتن یک سایت وردپرسی با سئو خوب هست.
 
-You can use the menu on the right-hand side to navigate the various different sections of the Pico wiki.
-======
+خدمات میزبانی وب خود را به دقت انتخاب کنید
+گوگل زمانی که سایت ها را برای رتبه بندی در نظر می گیرد یک میزبان خوب می تواند به شما کمک کند یک میزبان خوب میتواند علاوه بر تاثیر گذاشتن بر سرعت سایت بر تجربه کاربری بازدیدکنندگان هم تاثیر بگذارد پس درک میکنیم که یک میزبان خوب چقدر تاثیر گذار هست.
 
-## Documentation 
-Pico maintains several categories of documentation on the project. 
-* [User Docs](http://picocms.org/docs.html), basic documentation, installation, and help for all Pico users. 
-* [Developer Docs](http://picocms.org/plugin-dev.html), detailed documentation for novice and advanced plugin/theme developers. 
-* [Class Docs](http://picocms.org/phpDoc/master), for documentation of Pico's core and all associated classes, methods, etc...
+انتخاب قالب سایت بهینه شده برای موتورهای جستجو
+قالب سایت وردپرس یکی از مهم ترین انتخاب هایی است که برای سایت وردپرسی دارید.قالب ظاهر و چیدمان سایت شما را مشخص می کند و نقش جدیدی در سئو بازی می کند به عنوان مثال می تواند بر سرعت سایت شما تاثیر بگذارد و قالبی با داشتن اصطلاحا کد تمیز میتواند نقش خوبی در [سئو](https://www.seouser.ir/%D8%B3%D8%A6%D9%88-%DA%86%DB%8C%D8%B3%D8%AA/) شما بازی کند.
 
-There is also a [Solutions Cookbook](http://picocms.org/cookbook.html) of examples that provide problems and solutions for common tasks that arise when using Pico.
+از یک پلاگین اختصاصی سئو استفاده کنید
+یک پلاگین سئو میتواند به شما کمک کند در افزایش رتبه در موتورهای جستجو پلاگین های زیادی وجود دارند که به طور خاص برای بهبود سئو طراحی شده اند این پلاگین ها میتوانند ویژگی های کوچک و هدف مندی ایجاد کنند برای نتایج بهتر میتوانید یک پلاگین جامع سئو انتخاب کنید مثل yoast seo که یک مجموعه کامل از ویژگی های متمرکز بهینه سازی را به سایت شما اضافه می کند.
 
-## Customization
-Pico is highly customizable through plugins and themes which extend the functionality of Pico and make it even more awesome. 
-__If you are a plugin or theme developer/designer who has created content for Pico, make sure you add it to the wiki!__
+تغییر ساختار پیوند یکتا
+پیوند یکتا ساختار آدرس نوشته های شما هست ساختار پیوند آن ها اگر تمیزتر باشد و حاوی توصیفی که در نوشته شما هست در موتورهای جستجو بهتر رتبه بندی می شود مثلا اگر آدرس شما حاوی عدد باشد و آدرسی دیگر که حاوی نام پستی که نوشتید باشد آدرسی که نام پست را دارد بهتر رتبه بندی می شود.
 
-### Plugins
-* [Plugins Wiki](wiki/Pico-Plugins), pre-made Plugins to extend Pico's default behaviour. 
+ایجاد یک سایت مپ
+یک سایت مپ حاوی فهرستی از صفحات و مطالب و دیگر محتویات سایت شما هست که معمولا با سلسله مراتبی سازماندهی می شود هدف اولیه آن برقراری ارتباط با خزنده های موتورهای جستجو هست. استفاده از سایت مپ به طور مستقیم رتبه سایت شما را افزایش نمی دهد ولی یک ابزار مهم سئو هست تا به خزنده های موتورهای جستجو کمک کند تا صفحات و نحوه ارتباط آن ها را درک کنند .
 
-### Themes 
-* [Themes Wiki](wiki/Pico-Themes), pre-made Themes to change Pico's appearance. 
+استفاده از تگ هدینگ در طول محتوای شما
+تگ هدینگ برای بخش عناوین پست ها و صفحات به کار برده میشود مانند تگ های عنوان h1 و h2 و … خزنده ها توجه زیادی به عنوان ها دارند و از آن ها برای درک اینکه چگونه محتوای شما سازماندهی شده است و در مورد چه موضوعی هست استفاده میکنند.
 
-## Contribute
-> Don't ever feel like your input isn't important. Pico hadn't been actively maintained or developed in a year before Pico 0.9, and Pico 1.0.x were released. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
+تولید محتوا که مربوط به کلمات کلیدی تان باشد
+شما به احتمال زیاد قبلا با مفهوم کلمات کلیدی مواجه بوده اید این عبارات کوتاه هستند که موضوع محتوای شما را توصیف می کنند. انتخاب یک کلید واژه برای هر پست یا صفحه و استفاده از آن در مکان های مختلف مانند عناوین و خود محتوا یک روش رایج برای ارتباط دادن موضوع تان به خزنده های موتورهای جستجو و افزایش شانس نشان دادن محتوای خود در جستجوهای مرتبط هست البته باید توجه داشته باشید که از پر کردن کلمات کلیدی در بخش های مختلف اجتناب کنید یا کلید واژه های خود را در مکان های مختلف به کار نبرید که این کار غیر طبیعی و اسپم به نظر میرسد .
 
-You want to contribute to Pico? We really appreciate that! You can help make Pico better by [contributing code](https://github.com/picocms/Pico/pulls) or [reporting issues](https://github.com/picocms/Pico/issues), __but please take note of our [contribution guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md)__. 
+ایجاد پیوند های مفید داخلی و خارجی
+گوگل و دیگر موتورهای جستجو وب سایت شما را در خلا در نظر نمی گیرند در عوض آن ها به این نگاه میکنند که چقدر بهم مرتبط هست بسیاری از سایت استفاده می کنند از لینک ها در پست ها و صفحات که به خزنده ها بگویند که محتوای مشابه مربوطه را دارند و همچنین افراد دیگر را تشویق کنند که به سایت شما لینک دهند که این کار به موتورهای جستجو می گوید محتوای شما با ارزش است در استفاده از پیوندها مانند کلمات کلیدی اجتناب کنید از استفاده زیاد از لینک هایی که به صفحات بی ربط اشاره می کند یا فقط برای ترویج محصولات هستند چون با اینکار احتمالا رتبه بندی سایت شما در موتورهای جستجو آسیب می بیند استفاده صحیح از هر دو پیوند داخلی و خارجی کلید دستیابی به بهترین نتایج است .
 
-In general you can contribute to Pico in three different areas:
+استفاده از طراحی ریسپانسیو
+تعداد زیادی از مردم از دستگاه های تلفن همراه برای گشتن در اینترنت استفاده می کنند این به این معنی است که سایت شما نیاز دارد که با هر نوع وسیله ای که بازدید کننده از آن استفاده میکند برای دیدن سایت شما در آن وسیله خوب به نظر برسید طراحی responsive به قدری مهم است که گوگل از آن به عنوان یک عامل رتبه بندی استفاده می کند.
 
-* __Plugins & Themes__: You’re a plugin developer or theme designer? We love you guys! You can find tons of information about how to develop plugins and themes at http://picocms.org/plugin-dev.html. If you have created a plugin or theme, please add it to our [Wiki](https://github.com/picocms/Pico/wiki), either on the [plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins) or [themes](https://github.com/picocms/Pico/wiki/Pico-Themes) page. Doing so, we may select and promote your plugin or theme on [our website](http://picocms.org/plugins.html) as officially supported!
+بهینه سازی عکس ها
+تصاویر از اجزای مهم هر وب سایت هست آن ها جاذبه بصری را فراهم می کنند به اضافه اینکه آن ها به تجزیه متن کمک می کنند همان طور که می دانید کیفیت و اندازه تصاویر شما میتواند بر سرعت بارگذاری صفحات شما تاثیر بگذارد همچنین خزنده ها میوانند با استفاده از اطلاعاتی مانند عنوان و متن جایگزین در عکس ها سایت شما را درک کنند در بهینه سازی عکس ها کلمه کلیدی خود را در قسمت عنوان و متن جایگزین عکس ها وارد کنید.
 
-* __Documentation__: We always appreciate people improving our documentation. You can either improve the [inline user docs](https://github.com/picocms/Pico/edit/master/content-sample/index.md) or the more extensive [user docs on our website](https://github.com/picocms/Pico/tree/gh-pages/_docs). You can also improve the [docs for plugin and theme developers](https://github.com/picocms/Pico/tree/gh-pages/_plugin-dev). Simply fork Pico from [GitHub](https://github.com/picocms/Pico), change the Markdown files and open a [pull request](https://github.com/picocms/Pico/pulls).
+محتوای طولانی بنویسید
+زمانی که الگوریتم گوگل در حال تصمیم گیری درباره نحوه رتبه بندی محتوا هست آن ها توجه ویژه ای به طول محتوا می کنند این به این معنی نیست که محتوای کوتاه هیچ وقت رتبه خوبی ندارد با این حال محتوای طولانی یک مزیت هست علاوه بر این هر چه محتوا جامع تر باشد خزنده ها بهتر می توانند با موضوع محتوا و کلمات کلیدی و موارد دیگر ارتباط برقرار کنند و اینکه مطالب طولانی تر برای خوانندگان ارزشمند تر هست و بازدید کنندگان را تشویق می کند وقت بیشتری در سایت شما صرف کنند.
 
-* __Pico’s Core__: The supreme discipline is to work on Pico’s Core. Your contribution should help every Pico user to have a better experience with Pico. If this is the case, fork Pico from [GitHub](https://github.com/picocms/Pico) and open a [pull request](https://github.com/picocms/Pico/pulls). We look forward to your contribution!
+اضافه و به روز کردن منظم محتوا
+علاوه بر طول محتوا الگوریتم Google از فراوانی محتوا در هنگام تصمیم گیری برای رتبه بندی صفحات شما در نظر می گیرد و علاوه بر با کیفیت بودن محتوا تازگی محتوا هم مهم هست سعی کنید به طور مرتب محتوای جدید اضافه کنید و محتوای قدیمی را به روز کنید تا آن ها دوباره ارزیابی شوند و اهمیت بیشتری پیدا کنند.
 
-## &#9733; Showcase &#9733;
-Be sure to checkout our [Pico Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) -- it's chalked full of stunning sites made with Pico &amp; &hearts;!
+تمرکز کنید بروی کیفیت محتوا
+زمانی که موتورهای جستجو الگوریتم های پیچیده ای برای رتبه بندی وب سایت ها ایجاد می کنند هدف آن ها کمک به مناسب ترین و سود مند ترین وب سایت برای رتبه بندی بهتر است عوامل رتبه بندی خاص و تغییرات آن در طول زمان تغییر می کند اما موضوعات اساسی سازگار باقی می ماند اگر میخواهید موفقیت در سئو را ببینید باید بروی کیفیت محتوا تمرکز کنید.
+
+همانطور که در اول مقاله گفتم سئو پیچیدگی های بیشتری دارد و این روش ها جزو روش های کلی افزایش سئو سایت وردپرسی هست روش های جزئی تر در مقاله های قدیمی تر سایت موجود هست و در آینده هم روش های جزئی تر دیگر را بررسی میکنیم
