@@ -28,7 +28,6 @@
 * [Pico Images](https://github.com/wilcoverhoeven/pico-images-plugin) - Work with images within a Pico CMS theme.
 * [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
-* [Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
 * [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
@@ -64,6 +63,8 @@
 
 ### Deprecated
 
+* ~~[Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
+  * Use Pico's config parameters `pages_order_by_meta` and `pages_order_by: meta` to sort pages by any custom meta value
 * ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
   * Use Pico's official [HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) plugin instead
 * ~~[Pico Parse Pages Content](https://github.com/PhrozenByte/pico-parse-pages-content) - Parses the Markdown contents of all your pages.~~
