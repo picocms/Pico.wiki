@@ -63,7 +63,7 @@
 
 ### Deprecated
 
-* ~~[Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.
+* ~~[Pico Placing](https://github.com/ufgum/Pico-Placing) - Place the pages in any order in the Pico menu.~~
   * Use Pico's config parameters `pages_order_by_meta` and `pages_order_by: meta` to sort pages by any custom meta value
 * ~~[Pico QueryParamProvider](https://github.com/mightyplow/pico_QueryParamProvider) - Makes URL query parameters accessible to the twig templates.~~
   * Use Pico's official [HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) plugin instead
