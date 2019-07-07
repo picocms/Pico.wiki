@@ -29,6 +29,7 @@
 * [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
+* [Pico Resize](https://github.com/AngryUbuntuNerd/pico-resize) - Automatically create resized images
 * [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.
