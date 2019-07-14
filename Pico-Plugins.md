@@ -59,8 +59,10 @@
 * [PicoMailForms](https://github.com/jflepp/PicoMailForms) - Write forms in markdown and send mails. Specify custom success and error messages, send mails to a operator, enable Bootstrap forms
 * [PicoPageFolders](https://github.com/jflepp/PicoPageFolders) - Organizes pages in folders and provides multi language support.
 * [PicoFileTime](https://github.com/jflepp/PicoFileTime) - Adds the last write time to the page meta.
+  * [PicoPageModPlugin](https://gist.github.com/PhrozenByte/e8d73c2aa8013efa679d78e25ceec97e) - Adds a page's last modification time to its page data.
 * [GrabAssets](https://github.com/lloydsargent/grabassets) - Gets you a list of all your assets in a nice big array.
 * [MarkdownMacros](https://github.com/lloydsargent/MarkdownMacros) - Allows the user to create macros that can be embedded in Markdown files.
+* [PicoAssetsModPlugin](https://gist.github.com/PhrozenByte/fa97d431984b76b6a0476b3af94273ae) - Registers a Twig filter to add a asset's file modification time to an asset URL (e.g. stylesheets).
 
 ### Deprecated
 
