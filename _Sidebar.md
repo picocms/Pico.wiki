@@ -1,6 +1,6 @@
 Pico
 * [Wiki Home](https://github.com/picocms/Pico/wiki/Home)
-* [Website](http://crickclassics.com/) &#8594;
+* [Website](http://picocms.org) &#8594;
 
 Documentation 
 * <a href="http://picocms.org/docs/" target="_BLANK">User Docs</a> &#8594;
