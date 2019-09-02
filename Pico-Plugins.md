@@ -63,6 +63,7 @@
 * [GrabAssets](https://github.com/lloydsargent/grabassets) - Gets you a list of all your assets in a nice big array.
 * [MarkdownMacros](https://github.com/lloydsargent/MarkdownMacros) - Allows the user to create macros that can be embedded in Markdown files.
 * [PicoAssetsModPlugin](https://gist.github.com/PhrozenByte/fa97d431984b76b6a0476b3af94273ae) - Registers a Twig filter to add a asset's file modification time to an asset URL (e.g. stylesheets).
+* [FigureExtParsedownPicoPlugin](https://gist.github.com/PhrozenByte/4977cbb2aae750487d3532cf3715c40a) - Uses [Krzysztof Antoniak](https://gist.github.com/kantoniak)'s [`FigureExtParsedown` Parsedown plugin](https://gist.github.com/kantoniak/b1a5c7889e5583824487dc78d93da7cd) in Pico to wrap Markdown images in `<figure>` elements.
 
 ### Deprecated
 
