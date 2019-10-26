@@ -102,6 +102,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Load Plugins via Composer](https://github.com/rbnvrw/pico-load-plugins-composer) - Keep Pico plugins up to date using Composer and automatically load them in Pico
   * [Pico Cache](https://github.com/glumb/pico_cache) - Caches your Pico pages (ported to Pico 2.x, see above).
   * [Nano Cache](https://github.com/benplum/Nano-Cache) - Simple page caching
+  * [YoctoManager](https://github.com/xionluhnis/yoctomanager) - Media manager based on Pico Editor
   
 ### <a name="nav">Navigation</a>
   * [Pico Navigation](https://github.com/ahmet2106/pico-navigation)
