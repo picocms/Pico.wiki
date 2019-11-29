@@ -13,3 +13,9 @@ Statistics
 
   * `picocms/pico-composer`: https://packagist.org/packages/picocms/pico-composer/stats  
     All installations of `picocms/pico-composer` are also counted as installations of `picocms/pico`. If `picocms/pico` shows more installations than `picocms/pico-composer`, it is due to people creating their own `composer.json` or adding Pico to an existing project instead of using `picocms/pico-composer`.
+
+* **Pico CMS for Nextcloud Install Statistics:**
+
+  * **Git Clones & Traffic Statistics:** https://github.com/nextcloud/cms_pico/graphs/traffic
+
+  * **Release Asset Downloads:** http://www.somsubhra.com/github-release-stats/?username=nextcloud&repository=cms_pico
