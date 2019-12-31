@@ -22,6 +22,7 @@
 * [Uncluttered](https://github.com/randomchars42/pico-uncluttered) - Minimal mobile-friendly theme based on Bits and Pieces with initial support for hierarchically structured content via a plugin.
 * [Femto](https://github.com/randomchars42/pico-femto) - very simple theme made for simple blogs or as a skeleton to build upon
 * [LazyStrap](https://github.com/BesrourMS/LazyStrapPico) - Free Responsive Minimal Bootstrap Theme For Pico CMS
+* [Mondrian](https://github.com/codeandmedia/pico_mondrian) - A clean blog theme with references to [Piet Mondrian](https://en.wikipedia.org/wiki/Piet_Mondrian) in style elements
 <br>
 
 ## Themes for Pico 0.x `[deprecated]`
