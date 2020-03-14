@@ -53,4 +53,5 @@
 * [まちづくりエージェント(SIDE BEACH CITY)](http://sbc.yokohama/) - Organizations working in Yokohama, Kanagawa
 * [www.jardwebdesign.co.uk](http://www.jardwebdesign.co.uk) - freelancer / portfolio site, uses Pico.
 * [Prolégomènes](http://www.prolegomenes.com/) - This pure PICO website runs __more than 2000 pages__ with no problems !
+* [Claytonia.net](https://gaming.claytonia.net/) - Gaming community website, uses Pico.
 * __Made an awesome site using Pico? Add it to the list!__
