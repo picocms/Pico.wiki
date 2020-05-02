@@ -46,6 +46,10 @@
 [![Image of website](https://firmware.magboxes.xyz/assets/website.png)](https://firmware.magboxes.xyz)
 ---
 
+#### [www.ars-neurochirurgica.com](https://www.ars-neurochirurgica.com)
+-Personal medical knowledge base in german around the topic of neurosurgery. Running on PicoCMS since 2020
+---
+
 ## &#9734; More Awesome Sites! &#9734;
 * [www.secondemain.xyz](http://www.secondemain.xyz) - portfolio site, uses Pico.
 * [www.yannperson.com](http://www.yannperson.com) - portfolio site, uses Pico.
