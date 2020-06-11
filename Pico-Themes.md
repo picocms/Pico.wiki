@@ -7,7 +7,7 @@
 * [Magazine](https://github.com/BesrourMS/magazine) - Magazine : Blogging Theme for Pico CMS
 * [NotePaper](http://development.sjmcdougall.com/pico-themes/NotePaper/) - Dark wood grain, lined paper, and sticky note widgets.
 * [pico-jonbeckett](https://gitlab.com/jonbeckett/pico-jonbeckett) - Minimalist Bootstrap theme with Disqus and Google Analytics integration.
-* [simpleTwo](https://github.com/sonst-was/simpleTwo) - Simple, minimalistic theme with two columns.
+* [simpleTwo](https://github.com/sonst-was/simpleTwo) - [Deprecated] Simple, minimalistic theme with two columns.
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 * [somecode-theme](https://github.com/michael-hxx/somecode-theme) - A stupidly simple & blazing fast theme.
 * [Hold](https://github.com/BesrourMS/hold) - Personal Profile Theme for Pico CMS
