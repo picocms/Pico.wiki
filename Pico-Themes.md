@@ -23,6 +23,7 @@
 * [Femto](https://github.com/randomchars42/pico-femto) - very simple theme made for simple blogs or as a skeleton to build upon
 * [LazyStrap](https://github.com/BesrourMS/LazyStrapPico) - Free Responsive Minimal Bootstrap Theme For Pico CMS
 * [Mondrian](https://github.com/codeandmedia/pico_mondrian) - A clean blog theme with references to [Piet Mondrian](https://en.wikipedia.org/wiki/Piet_Mondrian) in style elements
+* [somenextcloud-theme](https://github.com/SrGMC/somenextcloud-theme) - A stupidly simple & blazing fast theme, inspired by the Nextcloud interface, for use along the Nextcloud's PicoCMS app.
 <br>
 
 ## Themes for Pico 0.x `[deprecated]`
