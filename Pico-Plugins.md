@@ -1,9 +1,10 @@
-## &#9733; Plugins for Pico 1.0 and Pico 2.0 &#9733;
+## &#9733; Plugins for Pico 1.0 and later &#9733;
 
 ### Official
 
 * [Pico File Prefixes](https://github.com/PhrozenByte/pico-file-prefixes) - Drop file prefixes from page URLs.
 * [Pico HTTP Parameters](https://github.com/PhrozenByte/pico-http-params) - Access HTTP GET and HTTP POST parameters in Twig templates.
+* [Pico Robots](https://github.com/PhrozenByte/pico-robots) - Do some search engine optimization and add a `robots.txt` and `sitemap.xml` to your website.
 
 ### Third-party
 
@@ -39,6 +40,7 @@
 * [Pico TooManyPages](https://github.com/bigicoin/PicoTooManyPages) - For sites with hundreds to thousands of pages, greatly improve performance by skipping the auto menu.
 * [Pico CurrentLevel](https://github.com/randomchars42/pico-currentlevel) - Display only pages on the current level in the directory hierarchy and provide a TWIG function for breadcrumbs.
 * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
+* [Pico Table of Contents](https://github.com/iridescent-dev/pico-toc-plugin) - Automatically generates a table of contents based on the elements `<h1>` to `<h6> `of your page.
 * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
 * [Pico HashTag](https://github.com/mcbSolutions/Pico-Plugins) - Highlights #hashtags in your site
 * [Pico Random](https://github.com/mcbSolutions/Pico-Plugins) - Adds random text and/or image to your site
@@ -65,6 +67,7 @@
 * [PicoAssetsModPlugin](https://gist.github.com/PhrozenByte/fa97d431984b76b6a0476b3af94273ae) - Registers a Twig filter to add a asset's file modification time to an asset URL (e.g. stylesheets).
 * [FigureExtParsedownPicoPlugin](https://gist.github.com/PhrozenByte/4977cbb2aae750487d3532cf3715c40a) - Uses [Krzysztof Antoniak](https://gist.github.com/kantoniak)'s [`FigureExtParsedown` Parsedown plugin](https://gist.github.com/kantoniak/b1a5c7889e5583824487dc78d93da7cd) in Pico to wrap Markdown images in `<figure>` elements.
 * [Pico ExternalData Plugin and TwigStringLoader Plugin](https://gist.github.com/marcus-at-localhost/19c8133509f6cd3001cd96ce7038ab92) - include external API data (or the metda data from an internal pico page) and render it directly in your content with Twig templating language.
+* [Pico MySQLList](https://github.com/psic/PicoCMS-MySQLList) - A simple plugin to fetch data in a MySQL database and put fields values into markdown.
 
 ### Deprecated
 
