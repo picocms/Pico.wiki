@@ -174,7 +174,6 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Contact](https://github.com/gidlov/pico-contact) - A simple contact form
   * [Pico Multilanguage](https://github.com/tilboerner/pico_multilanguage) - Support for content in multiple languages
     * [Pico Multilanguage (Updated)](https://github.com/RichardMN/pico_multilanguage) - Fork of the above plugin with updates for Pico 1.0. 
-  * [Pico SyntaxHighlighter](https://github.com/bricebou/pico_SyntaxHighlighter) - Adds SyntaxHighlighter scripts to all the pages (except the ones excluded via "single" meta informations)
   * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
   * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
   * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
