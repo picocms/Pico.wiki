@@ -23,6 +23,7 @@
 * [Pico Edit](https://github.com/blocknotes/pico_edit) - A simple admin for Pico with pages/404/options editor
   * [Pico Edit Mobile](https://github.com/AndiLeni/pico_edit) - A mobile-friendly fork of Pico Edit
   * [Pico Edit](https://github.com/Nepose/pico_edit) - Another fork with added functionality of direct editing config.yml file instead overwriting it
+  * [Pico Edit](https://github.com/HuidaeCho/pico_edit) - Yet another fork with support for non-alphabetic characters such as CJK in folder and page names
 * [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
@@ -69,6 +70,7 @@
 * [FigureExtParsedownPicoPlugin](https://gist.github.com/PhrozenByte/4977cbb2aae750487d3532cf3715c40a) - Uses [Krzysztof Antoniak](https://gist.github.com/kantoniak)'s [`FigureExtParsedown` Parsedown plugin](https://gist.github.com/kantoniak/b1a5c7889e5583824487dc78d93da7cd) in Pico to wrap Markdown images in `<figure>` elements.
 * [Pico ExternalData Plugin and TwigStringLoader Plugin](https://gist.github.com/marcus-at-localhost/19c8133509f6cd3001cd96ce7038ab92) - include external API data (or the metda data from an internal pico page) and render it directly in your content with Twig templating language.
 * [Pico MySQLList](https://github.com/psic/PicoCMS-MySQLList) - A simple plugin to fetch data in a MySQL database and put fields values into markdown.
+* [Pico Yet Another Linker](https://github.com/HuidaeCho/PicoYalinker) - A plugin to add the ability to create links with less typing in Markdown.
 
 ### Deprecated
 
