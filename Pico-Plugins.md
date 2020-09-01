@@ -71,6 +71,7 @@
 * [Pico ExternalData Plugin and TwigStringLoader Plugin](https://gist.github.com/marcus-at-localhost/19c8133509f6cd3001cd96ce7038ab92) - include external API data (or the metda data from an internal pico page) and render it directly in your content with Twig templating language.
 * [Pico MySQLList](https://github.com/psic/PicoCMS-MySQLList) - A simple plugin to fetch data in a MySQL database and put fields values into markdown.
 * [Pico Yet Another Linker](https://github.com/HuidaeCho/PicoYALinker) - A plugin to add the ability to create links with less typing in Markdown.
+* [Pico Redirect](https://gist.github.com/PhrozenByte/247e65a6b11790fc304de78e105347db) -  A simple Pico plugin to create redirection pages to arbitrary URLs.
 
 ### Deprecated
 
