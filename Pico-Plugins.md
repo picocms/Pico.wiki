@@ -72,6 +72,7 @@
 * [Pico MySQLList](https://github.com/psic/PicoCMS-MySQLList) - A simple plugin to fetch data in a MySQL database and put fields values into markdown.
 * [Pico Yet Another Linker](https://github.com/HuidaeCho/PicoYALinker) - A plugin to add the ability to create links with less typing in Markdown.
 * [Pico Redirect](https://gist.github.com/PhrozenByte/247e65a6b11790fc304de78e105347db) -  A simple Pico plugin to create redirection pages to arbitrary URLs.
+* [Pico Image Processor](https://github.com/ChristianGroeber/PicoImageProcessor) - Scaling images down to increase performance
 
 ### Deprecated
 
