@@ -24,7 +24,7 @@
 * [LazyStrap](https://github.com/BesrourMS/LazyStrapPico) - Free Responsive Minimal Bootstrap Theme For Pico CMS
 * [Mondrian](https://github.com/codeandmedia/pico_mondrian) - A clean blog theme with references to [Piet Mondrian](https://en.wikipedia.org/wiki/Piet_Mondrian) in style elements
 * [somenextcloud-theme](https://github.com/SrGMC/somenextcloud-theme) - A theme inspired by [Nextcloud](https://nextcloud.com) and [Notion](https://notion.so) interfaces, to use along the Nextcloud's PicoCMS app.
-* [tagblog theme](https://notabug.org/ohnonot/tagblog) - A minimalistic blog theme centered around tags
+* [tagblog theme](https://notabug.org/ohnonot/tagblog) - A minimalistic blog theme centered around tags ([mirror](https://framagit.org/ohnonot/tagblog))
 
 <br>
 
