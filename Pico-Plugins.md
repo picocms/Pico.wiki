@@ -33,6 +33,7 @@
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
 * [Pico Resize](https://github.com/AngryUbuntuNerd/pico-resize) - Automatically create resized images
+* [Pico Responsive Images](https://github.com/wlabarron/PicoResponsiveImages) - Add Markdown syntax for lazy loading images or use the HTML5 `srcset` attribute to provide more than once source image per image element.
 * [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.
@@ -89,7 +90,7 @@
 
 ## Plugins for Pico 0.X `[deprecated]`
 
-Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'll have to try them yourself. If you encounter any problems, please contact the plugin's developer by opening a new Issue in the plugin's GitHub repository and ask him to upgrade his plugin to Pico's latest major release.
+Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'll have to try them yourself. If you encounter any problems, please contact the plugin's developer by opening a new Issue in the plugin's GitHub repository and ask them to upgrade his plugin to Pico's latest major release.
 
 * [Core](#core)
 * [Navigation](#nav)
