@@ -8,7 +8,7 @@
 
 ### Third-party
 
-* [Pico Editor](https://github.com/astappiev/pico-editor) - Yet another simple admin page editor for >= Pico 2.0.
+* [Pico Editor](https://github.com/astappiev/pico-editor) - Yet another fork of simple admin page editor/manager for >= Pico 2.1.
 * [PicoAuth](https://github.com/picoauth/picoauth) - Provides various means of authentication and authorization to pages (user accounts, OAuth 2.0 login, access control, page locks).
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
 * [Pico Content Editor](https://github.com/nliautaud/pico-content-editor) - A WYSIWYG content editor.
