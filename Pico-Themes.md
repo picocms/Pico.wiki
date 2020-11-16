@@ -10,6 +10,7 @@
 * [simpleTwo](https://github.com/sonst-was/simpleTwo) - [Deprecated] Simple, minimalistic theme with two columns.
 * [Single](https://github.com/BesrourMS/single) - Pico CMS theme for personal sites
 * [somecode-theme](https://github.com/michael-hxx/somecode-theme) - A stupidly simple & blazing fast theme.
+* [Webfolio] (https://github.com/danialjose/pico-theme-webfolio) - Minimalist portfolio theme.
 * [Hold](https://github.com/BesrourMS/hold) - Personal Profile Theme for Pico CMS
 * [Personal](https://github.com/BesrourMS/personal) - Free Pico CMS theme that is good for resume and vcard websites.
 * [Clean Blog](https://github.com/BesrourMS/clean-blog) - A clean, Bootstrap blog theme for Pico CMS
