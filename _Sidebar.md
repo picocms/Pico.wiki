@@ -10,7 +10,7 @@ Documentation
 
 Customization
 * [Plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins)
-> * [Themes](https://github.com/picocms/Pico/wiki/Pico-Themes)
+** [Themes](https://github.com/picocms/Pico/wiki/Pico-Themes)
 
 Contributing 
 * [Overview](https://github.com/picocms/Pico/wiki#contribute)
