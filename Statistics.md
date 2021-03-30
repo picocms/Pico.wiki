@@ -4,7 +4,7 @@ Statistics
 * **Git Clones & Traffic Statistics:** https://github.com/picocms/Pico/graphs/traffic  
   Unfortunately access is limited to collaborators. Downloads of source code archives aren't counted by GitHub at the moment (see [isaacs/github#593](https://github.com/isaacs/github/issues/593)). Release asset downloads are counted separately (see below).
 
-* **Release Asset Downloads:** http://www.somsubhra.com/github-release-stats/?username=picocms&repository=Pico
+* **Release Asset Downloads:** https://somsubhra.github.io/github-release-stats/?username=picocms&repository=Pico
 
 * **Packagist Install Statistics:**
 
@@ -18,4 +18,4 @@ Statistics
 
   * **Git Clones & Traffic Statistics:** https://github.com/nextcloud/cms_pico/graphs/traffic
 
-  * **Release Asset Downloads:** http://www.somsubhra.com/github-release-stats/?username=nextcloud&repository=cms_pico
+  * **Release Asset Downloads:** https://somsubhra.github.io/github-release-stats/?username=nextcloud&repository=cms_pico
