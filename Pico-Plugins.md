@@ -8,6 +8,9 @@
 
 ### Third-party
 
+* [PicoPygments](https://framagit.org/ohnonot/PicoPygments) (also [here](https://notabug.org/ohnonot/PicoPygments)) - Adds [Pygments](https://github.com/GeSHi/geshi-1.0) syntax highlighting to code blocks. Pygments is fairly up-to-date wityh both lexers and styles and, IMHO, the best server-side solution.
+* [PicoGeSHi](https://framagit.org/ohnonot/PicoGeshi) (also [here](https://notabug.org/ohnonot/PicoGeshi)) - Adds [GeSHi](https://github.com/GeSHi/geshi-1.0) syntax highlighting to code blocks. Pure PHP, faster than PicoPygments, but some lexers are _way_ outdated.
+* [Pico Nested Pages (Updated)](https://github.com/BrianGon/pico-nestedpages) - Fork of [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) with updates for Pico 2.0.
 * [Pico Editor](https://github.com/astappiev/pico-editor) - Yet another fork of simple admin page editor/manager for >= Pico 2.1.
 * [PicoAuth](https://github.com/picoauth/picoauth) - Provides various means of authentication and authorization to pages (user accounts, OAuth 2.0 login, access control, page locks).
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
@@ -184,7 +187,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Leaflet](https://github.com/bricebou/pico_leaflet) - Brings Leaflet interactive maps to Pico CMS, provides meta.coordinates and meta.address, creates a map with all articles with one of these metas (or both)
   * [Pico Date range filter](https://github.com/DBC-Works/pico-date-range-filter) - List up the contents of the specified date range.
   * [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) - Include another page's content into this one
-    * [Pico Nested Pages (Updated)](https://github.com/BrianGon/pico-nestedpages) - Fork of the above plugin with updates for Pico 2.0. 
+    * superceded by [this fork](https://github.com/BrianGon/pico-nestedpages). 
   * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
   * [Pico Typogrify](https://github.com/mrockwood/Pico-Typogrify-Plugin) - Prettifies text, prevents widows, and provides CSS hooks to style some special cases
   * [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
