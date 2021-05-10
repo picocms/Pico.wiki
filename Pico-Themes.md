@@ -1,5 +1,7 @@
 ## &#9733; Themes for Pico 1.0 and Pico 2.0 &#9733;
 
+
+* [Pico Bulma](https://github.com/unicate/pico-bulma) - A lightweight Bulma theme and starter project for Pico CMS.
 * [Bits and Pieces](https://github.com/lostkeys/Bits-and-Pieces-Theme-for-Pico) - Turn Pico into a personal Wiki/KB front-end
 * [bt-theme](https://github.com/dmelo/bt-theme) - Start Bootstrap, Simple Sidebar.
 * [identity](https://github.com/BesrourMS/Identity) - HTML5UP Identity Template
