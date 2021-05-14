@@ -80,6 +80,7 @@
 * [Pico Yet Another Linker](https://github.com/HuidaeCho/PicoYALinker) - A plugin to add the ability to create links with less typing in Markdown.
 * [Pico Redirect](https://gist.github.com/PhrozenByte/247e65a6b11790fc304de78e105347db) -  A simple Pico plugin to create redirection pages to arbitrary URLs.
 * [Pico Image Processor](https://github.com/ChristianGroeber/PicoImageProcessor) - Scaling images down to increase performance
+* [Pico Charts](https://github.com/dengiken/picoCharts) - A plugin to show charts or graphs dynamically and easily by Graphviz
 
 ### Deprecated
 
