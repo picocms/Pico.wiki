@@ -20,7 +20,7 @@ __If you are a plugin or theme developer/designer who has created content for Pi
 * [Plugins Wiki](wiki/Pico-Plugins), even more user-made plugins.
 
 ### Themes 
-* [Promoted Themes](https://picocms.org/themes/), pre-made Themes to change Pico's appearance. 
+* [Themes gallery](https://picocms.org/themes/), pre-made Themes to change Pico's appearance. 
 
 ## Contribute
 > Don't ever feel like your input isn't important. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
