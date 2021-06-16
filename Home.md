@@ -13,22 +13,23 @@ There is also a [Solutions Cookbook](http://picocms.org/cookbook.html) of exampl
 
 ## Customization
 Pico is highly customizable through plugins and themes which extend the functionality of Pico and make it even more awesome. 
-__If you are a plugin or theme developer/designer who has created content for Pico, make sure you add it to the wiki!__
+__If you are a plugin or theme developer/designer who has created content for Pico, make sure you add it to the wiki and consider a pull request for our website!__
 
 ### Plugins
-* [Plugins Wiki](wiki/Pico-Plugins), pre-made Plugins to extend Pico's default behaviour. 
+* [Promoted Plugins](https://picocms.org/plugins/), pre-made plugins to extend Pico's default behaviour. 
+* [Plugins Wiki](wiki/Pico-Plugins), even more user-made plugins.
 
 ### Themes 
-* [Themes Wiki](wiki/Pico-Themes), pre-made Themes to change Pico's appearance. 
+* [Promoted Themes](https://picocms.org/themes/), pre-made Themes to change Pico's appearance. 
 
 ## Contribute
-> Don't ever feel like your input isn't important. Pico hadn't been actively maintained or developed in a year before Pico 0.9, and Pico 1.0.x were released. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
+> Don't ever feel like your input isn't important. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
 
 You want to contribute to Pico? We really appreciate that! You can help make Pico better by [contributing code](https://github.com/picocms/Pico/pulls) or [reporting issues](https://github.com/picocms/Pico/issues), __but please take note of our [contribution guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md)__. 
 
 In general you can contribute to Pico in three different areas:
 
-* __Plugins & Themes__: You’re a plugin developer or theme designer? We love you guys! You can find tons of information about how to develop plugins and themes at http://picocms.org/plugin-dev.html. If you have created a plugin or theme, please add it to our [Wiki](https://github.com/picocms/Pico/wiki), either on the [plugins](https://github.com/picocms/Pico/wiki/Pico-Plugins) or [themes](https://github.com/picocms/Pico/wiki/Pico-Themes) page. Doing so, we may select and promote your plugin or theme on [our website](http://picocms.org/plugins.html) as officially supported!
+* __Plugins & Themes__: You’re a plugin developer or theme designer? We love you folks! You can find tons of information about how to develop plugins and themes at http://picocms.org/plugin-dev.html. If you have created a theme, consider [submitting](https://picocms.org/in-depth/submission_guidelines/) it to [our website](https://picocms.org/themes/). If you have created a plugin, please add it to our [Wiki](https://github.com/picocms/Pico/wiki/Pico-Plugins) or consider creating a pull request for [our website](http://picocms.org/plugins.html).
 
 * __Documentation__: We always appreciate people improving our documentation. You can either improve the [inline user docs](https://github.com/picocms/Pico/edit/master/content-sample/index.md) or the more extensive [user docs on our website](https://github.com/picocms/Pico/tree/gh-pages/_docs). You can also improve the [docs for plugin and theme developers](https://github.com/picocms/Pico/tree/gh-pages/_plugin-dev). Simply fork Pico from [GitHub](https://github.com/picocms/Pico), change the Markdown files and open a [pull request](https://github.com/picocms/Pico/pulls).
 
