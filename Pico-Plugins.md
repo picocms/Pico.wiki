@@ -33,6 +33,7 @@
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
 * [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
 * [Pico Images](https://github.com/wilcoverhoeven/pico-images-plugin) - Work with images within a Pico CMS theme.
+* [Pico Index Fallback](https://github.com/LyseonTech/PicoIndexFallback) - Fallback when index.md file does not exist.
 * [Pico Menu Hiding](https://github.com/ufgum/Pico-Hide) - Hide pages in the Pico menu. 
 * [Pico Minify](https://github.com/NiklasTeich/pico-minify) - Simple plugin to minify the HTML output (0.x/1.x)
 * [Pico Random Page](https://github.com/PontusHorn/Pico-Random-Page) - Enable a link to go to a random page on your site.
