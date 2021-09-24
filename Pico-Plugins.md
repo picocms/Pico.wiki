@@ -29,6 +29,7 @@
   * [Pico Edit](https://github.com/Nepose/pico_edit) - Another fork with added functionality of direct editing config.yml file instead overwriting it
   * [Pico Edit](https://github.com/HuidaeCho/pico_edit) - Yet another fork with support for non-alphabetic characters such as CJK in folder and page names
 * [Pico Embed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
+* [Pico Video Embed](https://git.kompot.si/kompot/PicoVideoEmbed) - Embed PeerTube, Vimeo and YouTube videos responsively in shortcode format.
 * [Pico GAnalytics](https://github.com/bricebou/pico_ganalytics) - Google Analytics plugin with basic options.
 * [Pico GitHub Activity](http://github.com/theshka/pico_githubactivity) - Add your public GitHub activity feed to Pico.
 * [Pico Gzip](https://github.com/tworabbits/Pico-Gzip) - Enables Gzip compression on your pages.
@@ -195,6 +196,7 @@ Plugins made for Pico 0.X may still work with Pico 1.0 and later, however, you'l
   * [Pico Categories On the Fly](https://github.com/mirabalj/pico-categories-plugin) - Magically show the posts with category entered in the URL. Not more directories. You can too add _keywords_ to posts for SEO!
   * [Pico Typogrify](https://github.com/mrockwood/Pico-Typogrify-Plugin) - Prettifies text, prevents widows, and provides CSS hooks to style some special cases
   * [PicoEmbed](https://github.com/s4ad/PicoEmbed) - Embed YouTube videos in wordpress-like shortcode format.
+  * [Pico Video Embed](https://git.kompot.si/kompot/PicoVideoEmbed) - Embed PeerTube, Vimeo and YouTube videos responsively in shortcode format.
 
 #### Broken
 * ~~[Pico Sections](https://github.com/samisiuvatti/pico-sections) - Divide your content into different sections~~
