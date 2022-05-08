@@ -8,7 +8,7 @@
 
 ### Third-party
 
-* [PicoPygments](https://framagit.org/ohnonot/PicoPygments) (also [here](https://notabug.org/ohnonot/PicoPygments)) - Adds [Pygments](https://pygments.org/) syntax highlighting to code blocks. Pygments is fairly up-to-date wityh both lexers and styles and, IMHO, the best server-side solution.
+* [PicoPygments](https://framagit.org/ohnonot/PicoPygments) (also [here](https://notabug.org/ohnonot/PicoPygments)) - Adds [Pygments](https://pygments.org/) syntax highlighting to code blocks. Pygments is up-to-date with both lexers and styles and, IMHO, the best server-side solution.
 * [PicoGeSHi](https://framagit.org/ohnonot/PicoGeshi) (also [here](https://notabug.org/ohnonot/PicoGeshi)) - Adds [GeSHi](https://github.com/GeSHi/geshi-1.0) syntax highlighting to code blocks. Pure PHP, faster than PicoPygments, but some lexers are _way_ outdated.
 * [Pico Nested Pages (Updated)](https://github.com/BrianGon/pico-nestedpages) - Fork of [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) with updates for Pico 2.0.
 * [Pico Editor](https://github.com/astappiev/pico-editor) - Yet another fork of simple admin page editor/manager for >= Pico 2.1.
