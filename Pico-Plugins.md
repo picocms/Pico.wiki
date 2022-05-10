@@ -44,7 +44,7 @@
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
 * [Pico Cache](https://notabug.org/ohnonot/PicoZCache) (also [here](https://framagit.org/ohnonot/PicoZCache)) - Caches pages in your website to .html files. Staggeringly fast loading times!  
   Fixed some bugs, added functionality. Tried to bring together all the good things from various forks, and more.
-* ~~[Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.~~
+* ~~[Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.~~ Plugin has a serious bug. A pull request exists, which the author hasn't merged for 2.5 years.
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Ampia](https://github.com/bigicoin/PicoAmpia) - Provides support for Google AMP and Facebook Instant Articles for your site.
