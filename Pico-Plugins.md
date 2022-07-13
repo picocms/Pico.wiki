@@ -13,6 +13,7 @@
 * [Pico Nested Pages (Updated)](https://github.com/BrianGon/pico-nestedpages) - Fork of [Pico Nested Pages](https://github.com/coofercat/pico-nestedpages) with updates for Pico 2.0.
 * [Pico Editor](https://github.com/astappiev/pico-editor) - Yet another fork of simple admin page editor/manager for >= Pico 2.1.
 * [PicoAuth](https://github.com/picoauth/picoauth) - Provides various means of authentication and authorization to pages (user accounts, OAuth 2.0 login, access control, page locks).
+* [PicoLock](https://github.com/mswiege/picolock) - A simple "hide your Pico CMS website behind a password" plugin.
 * [Pico Users](https://github.com/nliautaud/pico-users) - Users/rights management system for private pages with login/logout and 403-Unauthorized page.
 * [Pico Content Editor](https://github.com/nliautaud/pico-content-editor) - A WYSIWYG content editor.
 * [Pico Collection](https://github.com/HLSiira/PicoPlugins) - A collection of plugins set to work with the 3.0 Pico API.
