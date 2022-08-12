@@ -46,6 +46,7 @@
 * [Pico Cache](https://notabug.org/ohnonot/PicoZCache) (also [here](https://framagit.org/ohnonot/PicoZCache)) - Caches pages in your website to .html files. Staggeringly fast loading times!  
   Fixed some bugs, added functionality. Tried to bring together all the good things from various forks, and more.
 * ~~[Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.~~ Plugin has a serious bug. A pull request exists, which the author hasn't merged for 2.5 years.
+* [Pico Image Cacher](https://gist.github.com/digfish/c4aafaca1d5daad7527faad1583c5f96) - Stores all externally hosted images in a folder in your assets dir and rewrites the images urls
 * [Pico Tags](https://github.com/PontusHorn/Pico-Tags) - Add tags and tag filters to your pages.
 * [Pico XML Sitemap](https://github.com/DaveKin/Pico_Sitemap/) - Generate a valid XML Sitemap of your Pico install.
 * [Pico Ampia](https://github.com/bigicoin/PicoAmpia) - Provides support for Google AMP and Facebook Instant Articles for your site.
