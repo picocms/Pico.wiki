@@ -43,7 +43,7 @@
 * [Pico Responsive Images](https://github.com/wlabarron/PicoResponsiveImages) - Add Markdown syntax for lazy loading images or use the HTML5 `srcset` attribute to provide more than once source image per image element.
 * [Pico RssMaker](https://github.com/MattByName/Pico-RssMaker) - Generates an RSS feed for pages with a date.
 * [Pico Search](https://github.com/PontusHorn/Pico-Search) - Basic search for pages on your site.
-* [Pico Cache](https://notabug.org/ohnonot/PicoZCache) (also [here](https://framagit.org/ohnonot/PicoZCache)) - Caches pages in your website to .html files. Staggeringly fast loading times!  
+* [PicoZCache](https://notabug.org/ohnonot/PicoZCache) (also [here](https://framagit.org/ohnonot/PicoZCache)) - Caches pages in your website to .html files. Staggeringly fast loading times!  
   Fixed some bugs, added functionality. Tried to bring together all the good things from various forks, and more.
 * ~~[Pico Cache](https://github.com/Nepose/pico_cache) - Caches pages in your website to .html files.~~ Plugin has a serious bug. A pull request exists, which the author hasn't merged for 2.5 years.
 * [Pico Image Cacher](https://gist.github.com/digfish/c4aafaca1d5daad7527faad1583c5f96) - Stores all externally hosted images in a folder in your assets dir and rewrites the images urls
@@ -52,6 +52,7 @@
 * [Pico Ampia](https://github.com/bigicoin/PicoAmpia) - Provides support for Google AMP and Facebook Instant Articles for your site.
 * [Pico TooManyPages](https://github.com/bigicoin/PicoTooManyPages) - For sites with hundreds to thousands of pages, greatly improve performance by skipping the auto menu.
 * [Pico CurrentLevel](https://github.com/randomchars42/pico-currentlevel) - Display only pages on the current level in the directory hierarchy and provide a TWIG function for breadcrumbs.
+* [PicoTableOfContent](https://notabug.org/ohnonot/PicoTableOfContent) (also [here](https://framagit.org/ohnonot/PicoTableOfContent)) - Generates a table of contents for the current page, adds backlinks to headers and a separate stylesheet.
 * [Pico Table of Contents](https://github.com/mcbSolutions/Pico-Plugins) - Generates a table of contents for the current page.
 * [Pico Table of Contents](https://github.com/iridescent-dev/pico-toc-plugin) - Automatically generates a table of contents based on the elements `<h1>` to `<h6> `of your page.
 * [Pico Html Sitemap](https://github.com/mcbSolutions/Pico-Plugins)
@@ -68,6 +69,7 @@
 * [Pico Tumblr Gallery](https://github.com/lorraul/pico-tumblr-gallery) - Create galleries from tagged Tumblr image posts.
 * [Pico UI: Card](https://github.com/bigicoin/PicoUI) - Display a Card UI box, typically used for homepage or menu pages to show featured content on your site.
 * [Pico UI: Carousel](https://github.com/bigicoin/PicoUI) - Display a Carousel UI box, typically used for homepage or menu pages to show featured content on your site.
+* [PicoTargetBlank](https://notabug.org/ohnonot/PicoTargetBlank) (also [here](https://framagit.org/ohnonot/PicoTargetBlank)) - opens external links in a new tab and marks them.
 * [PicoSuggestedLinks](https://github.com/bigicoin/PicoSuggestedLinks) - Display a "Recommended links" module at the bottom of pages, containing a randomized list of links you define.
 * [ForceHttpsPlugin](https://github.com/alejandroliu/ForceHttpsPlugin) - A plugin to force the use of https protocol.
 * [Asset Data](https://github.com/trevorskey/picocms_asset_data_plugin) - Provides information about folder contents to Twig templates.
@@ -87,6 +89,7 @@
 * [Pico Redirect](https://gist.github.com/PhrozenByte/247e65a6b11790fc304de78e105347db) -  A simple Pico plugin to create redirection pages to arbitrary URLs.
 * [Pico Image Processor](https://github.com/ChristianGroeber/PicoImageProcessor) - Scaling images down to increase performance
 * [Pico Charts](https://github.com/dengiken/picoCharts) - A plugin to show charts or graphs dynamically and easily by Graphviz
+* [PicoYncludeRaw](https://notabug.org/ohnonot/PicoYncludeRaw) (also [here](https://framagit.org/ohnonot/PicoYncludeRaw)) - injects raw file contents into content after it has been processed.
 
 ### Deprecated
 
