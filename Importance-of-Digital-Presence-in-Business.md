@@ -2,7 +2,7 @@
 In today's world, the number of people who shop online is increasing. According to Research 2.1 Billion people do shopping online. It is important to grab this opportunity where the trend for shopping online is increasing rapidly. 
 - It increases the brand's trust 
 - It increases your business's reputation 
-- It enhances the chance to [scale up your business](s://www.apexdigitalagency.com.au/web-design/)
+- It enhances the chance to [scale up your business](https://www.apexdigitalagency.com.au/web-design/)
 - Transform your offline business into [E-commerce Shops](https://www.apexdigitalagency.com.au/web-design/ecommerce-web-design/) to generate more leads. 
 
 
