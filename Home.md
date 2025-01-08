@@ -7,7 +7,7 @@ You can use the menu on the right-hand side to navigate the various different se
 Pico maintains several categories of documentation on the project. 
 * [User Docs](http://picocms.org/docs.html), basic documentation, installation, and help for all Pico users. 
 * [Developer Docs](http://picocms.org/plugin-dev.html), detailed documentation for novice and advanced plugin/theme developers. 
-* [Class Docs](http://picocms.org/phpDoc/master), for documentation of Pico's core and all associated classes, methods, etc... [visit our website](https://bizop.org)
+* [Class Docs](http://picocms.org/phpDoc/master), for documentation of Pico's core and all associated classes, methods, etc...
 
 There is also a [Solutions Cookbook](http://picocms.org/cookbook.html) of examples that provide problems and solutions for common tasks that arise when using Pico.
 
