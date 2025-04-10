@@ -1,40 +1,39 @@
-![Asraderm Wiki](https://cdn.shopify.com/s/files/1/0475/0835/7280/files/Asraderm_SVG_Logo.svg?v=1727874024)
+![Pico Wiki](https://cloud.githubusercontent.com/assets/640217/11355145/5293edea-9218-11e5-84eb-0c5d26777c6a.jpg)
 
-## What is Asraderm?
+You can use the menu on the right-hand side to navigate the various different sections of the Pico wiki.
+======
 
-### A Powerful Solution for Skin Problems
+## Documentation 
+Pico maintains several categories of documentation on the project. 
+* [User Docs](http://picocms.org/docs.html), basic documentation, installation, and help for all Pico users. 
+* [Developer Docs](http://picocms.org/plugin-dev.html), detailed documentation for novice and advanced plugin/theme developers. 
+* [Class Docs](http://picocms.org/phpDoc/master), for documentation of Pico's core and all associated classes, methods, etc...
 
-Asraderm is a trusted skincare product made for people who want clear, healthy, and glowing skin. It is recommended by many dermatologists because it works well on acne, pimples, dark spots, scars, and uneven skin tone. The formula is made with safe and skin-friendly ingredients. It works on all types of skin, whether you have oily, dry, or combination skin. The cream is lightweight and fast-absorbing, so it doesn’t leave your skin feeling greasy or sticky. It helps improve the overall texture and look of your skin. People who use Asraderm often see changes in their skin in just a few weeks. If you have acne marks, pigmentation, or old pimple scars, [Asraderm](https://www.asraderm.pk/) can help lighten them with regular use. It also helps prevent future breakouts by keeping your pores clean. This makes it a great choice for both teenagers and adults.
+There is also a [Solutions Cookbook](http://picocms.org/cookbook.html) of examples that provide problems and solutions for common tasks that arise when using Pico.
 
-### How Does Asraderm Work?
+## Customization
+Pico is highly customizable through plugins and themes which extend the functionality of Pico and make it even more awesome. 
+__If you are a plugin or theme developer/designer who has created content for Pico, make sure you add it to the wiki and consider a pull request for our website!__
 
-Asraderm works by using active ingredients that go deep into your skin. These ingredients help to heal acne, lighten scars, and make your skin look fresh and even. It does not just work on the top layer. It goes deeper to fix the problem from inside. The cream helps to remove dead skin cells, so your pores don’t get blocked. This keeps your skin clean and helps stop new pimples from forming. It also controls the extra oil on your face, which is one of the main causes of acne. The anti-inflammatory agents in Asraderm reduce redness, swelling, and irritation.
+### Plugins
+* [Promoted Plugins](https://picocms.org/plugins/), pre-made plugins to extend Pico's default behaviour. 
+* [Plugins Wiki](wiki/Pico-Plugins), even more user-made plugins.
 
-## Why Choose Asraderm for Your Skin?
+### Themes 
+* [Themes gallery](https://picocms.org/themes/), pre-made Themes to change Pico's appearance. 
 
-### Benefits of Asraderm
+## Contribute
+> Don't ever feel like your input isn't important. All of our contributions (no matter how small or large) are the only thing keeping Pico alive-- so if you're interested in seeing Pico grow and flourish, contribute away! 
 
-There are many good reasons to use Asraderm. First, it helps to reduce acne and dark spots that make your skin look dull or tired. The formula is designed to clear up your skin without drying it out. That makes it great for daily use. If you have scars from pimples or other skin issues, Asraderm helps to fade them slowly. It evens out your skin tone and gives you a smoother feel. It also improves your skin’s texture, making it feel soft and look bright. One big plus is that Asraderm is non-greasy. It doesn’t feel sticky, so you can apply it before school, work, or even under your makeup. It’s fast-absorbing and works in the background while you go about your day.
-How to Use Asraderm Correctly
-Using Asraderm the right way helps you get the best results. Here’s how you can use it step by step:
+You want to contribute to Pico? We really appreciate that! You can help make Pico better by [contributing code](https://github.com/picocms/Pico/pulls) or [reporting issues](https://github.com/picocms/Pico/issues), __but please take note of our [contribution guidelines](https://github.com/picocms/Pico/blob/master/CONTRIBUTING.md)__. 
 
-* Clean your face gently with a mild face wash and pat dry.
-* Take a small amount of Asraderm on your finger. A pea-sized amount is enough.
-* Apply it only on the affected areas like pimples, scars, or dark spots.
-* Use it twice a day—once in the morning and once at night—for faster results.
+In general you can contribute to Pico in three different areas:
 
-Make sure you avoid sunlight after using Asraderm, especially during the day. If you need to go outside, use sunscreen to protect your skin. Also, do not use it with other strong creams unless your doctor tells you to. Keep using Asraderm regularly for at least 4 to 6 weeks. You will begin to see clearer, brighter, and healthier skin. Asraderm is easy to use and fits perfectly into your daily skincare routine. Follow the steps, and you will start seeing the difference in no time!
+* __Plugins & Themes__: You’re a plugin developer or theme designer? We love you folks! You can find tons of information about how to develop plugins and themes at http://picocms.org/plugin-dev.html. If you have created a theme, consider [submitting](https://picocms.org/in-depth/submission_guidelines/) it to [our website](https://picocms.org/themes/). If you have created a plugin, please add it to our [Wiki](https://github.com/picocms/Pico/wiki/Pico-Plugins) or consider creating a pull request for [our website](http://picocms.org/plugins.html).
 
-### FAQs
+* __Documentation__: We always appreciate people improving our documentation. You can either improve the [inline user docs](https://github.com/picocms/Pico/edit/master/content-sample/index.md) or the more extensive [user docs on our website](https://github.com/picocms/Pico/tree/gh-pages/_docs). You can also improve the [docs for plugin and theme developers](https://github.com/picocms/Pico/tree/gh-pages/_plugin-dev). Simply fork Pico from [GitHub](https://github.com/picocms/Pico), change the Markdown files and open a [pull request](https://github.com/picocms/Pico/pulls).
 
-**Is Asraderm safe for all skin types?**
-Yes, it is designed to be gentle and safe [picocms](https://github.com/picocms/Pico) most skin types, but a patch test is always recommended.
+* __Pico’s Core__: The supreme discipline is to work on Pico’s Core. Your contribution should help every Pico user to have a better experience with Pico. If this is the case, fork Pico from [GitHub](https://github.com/picocms/Pico) and open a [pull request](https://github.com/picocms/Pico/pulls). We look forward to your contribution!
 
-**How long does it take to see results with Asraderm?**
-You may notice improvement in 1–2 weeks, with full results in 4–6 weeks of consistent use.
-
-**Can I use makeup after applying Asraderm?**
-Yes, allow the product to fully absorb before applying makeup.
-
-**Does Asraderm treat old scars too?**
-Yes, it can help fade both new and old scars over time with regular use.
+## &#9733; Showcase &#9733;
+Be sure to checkout our [Pico Showcase](https://github.com/picocms/Pico/wiki/Pico-Showcase) -- it's chalked full of stunning sites made with Pico &amp; &hearts;!
